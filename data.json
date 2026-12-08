@@ -1,0 +1,1638 @@
+{
+  "courses": [
+    {
+      "id": "tkwP-bGYVo_sDmdZKVkIo5SgnkmpwQu3eI0MGEOdw30",
+      "name": "TOEIC",
+      "totalSentences": 159,
+      "totalLessons": 2,
+      "lessons": [
+        {
+          "id": "1SKS5n8m8B8B7cLn71vdu0n6CfVjOHzOCP00xvhhE_E",
+          "name": "Pictures with ONE person - Part 1",
+          "totalSentences": 39,
+          "sentences": [
+            {
+              "id": "JUNbzZMd3Kunu2BgWrM2pBLBzpkeHOKO5njxS5D3ab4",
+              "english": "She's putting away a microscope.",
+              "vietnamese": "Cô ấy đang cất một chiếc kính hiển vi.",
+              "image": "https://drive.google.com/thumbnail?id=1OINjb1JNCDHNoTcqF0Vrr9aHRE4avenR&sz=w1000",
+              "vocab": [
+                "put away: cất đi",
+                "microscope: kính hiển vi"
+              ]
+            },
+            {
+              "id": "owy3sqa7-4kArg0wo9f4KAhIkB2ILxe4cPzvYlrND7Q",
+              "english": "She's taking off a coat.",
+              "vietnamese": "Cô ấy đang cởi áo khoác.",
+              "image": "https://drive.google.com/thumbnail?id=1OINjb1JNCDHNoTcqF0Vrr9aHRE4avenR&sz=w1000",
+              "vocab": [
+                "take off: cởi ra",
+                "coat: áo khoác"
+              ]
+            },
+            {
+              "id": "bzmRD5L1rPwhslbnkEPnO6la_W1I_btYLgd_na6SdXc",
+              "english": "She's examining some safety glasses.",
+              "vietnamese": "Cô ấy đang kiểm tra kính bảo hộ.",
+              "image": "https://drive.google.com/thumbnail?id=1OINjb1JNCDHNoTcqF0Vrr9aHRE4avenR&sz=w1000",
+              "vocab": [
+                "examine: kiểm tra, xem xét",
+                "safety glasses: kính bảo hộ"
+              ]
+            },
+            {
+              "id": "xlEBdBu6cWdQORgXvtdDUUm4UYEOmgz3Fe0PspGlkzY",
+              "english": "She's using some laboratory equipment.",
+              "vietnamese": "Cô ấy đang sử dụng một số thiết bị phòng thí nghiệm.",
+              "image": "https://drive.google.com/thumbnail?id=1OINjb1JNCDHNoTcqF0Vrr9aHRE4avenR&sz=w1000",
+              "vocab": [
+                "laboratory equipment: thiết bị phòng thí nghiệm",
+                "use: sử dụng"
+              ]
+            },
+            {
+              "id": "IeUk8gplNimFGctTTHYeNzvwwMOBcrVyNYt-97Su5kk",
+              "english": "He's picking up a bag.",
+              "vietnamese": "Anh ấy đang nhấc một chiếc túi lên.",
+              "image": "https://drive.google.com/thumbnail?id=1btMLYOmnPYK14Z03Z8PKiaEfH9HlsDbz&sz=w1000",
+              "vocab": [
+                "pick up: nhấc lên",
+                "bag: túi"
+              ]
+            },
+            {
+              "id": "FwEoWr_H-a-AquLxmKOO7FbrZ2dTzXrGLKDYJ9mkXSE",
+              "english": "He's cycling on a road.",
+              "vietnamese": "Anh ấy đang đạp xe trên đường.",
+              "image": "https://drive.google.com/thumbnail?id=1btMLYOmnPYK14Z03Z8PKiaEfH9HlsDbz&sz=w1000",
+              "vocab": [
+                "cycle: đạp xe",
+                "road: con đường"
+              ]
+            },
+            {
+              "id": "FZEE8Dhz0F2o4t6Gmy9thu0yb2FEF3wbn0mnN45DBdA",
+              "english": "He's climbing some rocks.",
+              "vietnamese": "Anh ấy đang trèo lên những tảng đá.",
+              "image": "https://drive.google.com/thumbnail?id=1btMLYOmnPYK14Z03Z8PKiaEfH9HlsDbz&sz=w1000",
+              "vocab": [
+                "climb: trèo, leo",
+                "rock: tảng đá"
+              ]
+            },
+            {
+              "id": "PgJAh74inCHMgstdjXQAOt8qA9u4rTYIQ-5PUzp-RiE",
+              "english": "He's wearing a jacket.",
+              "vietnamese": "Anh ấy đang mặc áo khoác.",
+              "image": "https://drive.google.com/thumbnail?id=1btMLYOmnPYK14Z03Z8PKiaEfH9HlsDbz&sz=w1000",
+              "vocab": [
+                "wear: mặc, đeo",
+                "jacket: áo khoác"
+              ]
+            },
+            {
+              "id": "-IOv_KUAaPbvTW2hfO8tJqdj6UnjHebHfFKq1Uz5mhQ",
+              "english": "A woman's working at a laptop computer.",
+              "vietnamese": "Một người phụ nữ đang làm việc trên máy tính xách tay.",
+              "image": "https://drive.google.com/thumbnail?id=1NBLgVqzuCS_6Sc_wuxZc7ubPb-i1RGqh&sz=w1000",
+              "vocab": [
+                "work at: làm việc trên",
+                "laptop computer: máy tính xách tay"
+              ]
+            },
+            {
+              "id": "CBEoTEgF2GpXQzQaTRm4Z_pBmx6kJ5-vkUmtRgv-ttU",
+              "english": "A woman's drinking from a bottle.",
+              "vietnamese": "Một người phụ nữ đang uống nước từ chai.",
+              "image": "https://drive.google.com/thumbnail?id=1NBLgVqzuCS_6Sc_wuxZc7ubPb-i1RGqh&sz=w1000",
+              "vocab": [
+                "drink from: uống từ",
+                "bottle: chai"
+              ]
+            },
+            {
+              "id": "nhTUdDndOfLIuzpZ1nVSMqOG1uQrAbt8HWiJSyFVljk",
+              "english": "A woman's stacking some furniture.",
+              "vietnamese": "Một người phụ nữ đang xếp chồng một số đồ nội thất.",
+              "image": "https://drive.google.com/thumbnail?id=1NBLgVqzuCS_6Sc_wuxZc7ubPb-i1RGqh&sz=w1000",
+              "vocab": [
+                "stack: xếp chồng",
+                "furniture: đồ nội thất"
+              ]
+            },
+            {
+              "id": "tIed4gBNuOe9UkEmNfRbqFcHNZHjdVKSDtQAprnUfsQ",
+              "english": "A woman's putting items in a backpack.",
+              "vietnamese": "Một người phụ nữ đang đặt các món đồ vào ba lô.",
+              "image": "https://drive.google.com/thumbnail?id=1NBLgVqzuCS_6Sc_wuxZc7ubPb-i1RGqh&sz=w1000",
+              "vocab": [
+                "put ... in: đặt ... vào",
+                "item: món đồ",
+                "backpack: ba lô"
+              ]
+            },
+            {
+              "id": "zDe0FE1fZaioJVVWyK6E7PzKLHuK_BCDqFFXW5m0GpM",
+              "english": "A woman is making a pot of coffee.",
+              "vietnamese": "Một người phụ nữ đang pha một bình cà phê.",
+              "image": "https://drive.google.com/thumbnail?id=1k13Vu7t9Tv0tKAHWR_O9Pl32X0JOcC3Y&sz=w1000",
+              "vocab": [
+                "make coffee: pha cà phê",
+                "pot: bình"
+              ]
+            },
+            {
+              "id": "bV02IAjTkX3tr2kvEVgfx1U9rrBrPwKo7AQdp2tq_BM",
+              "english": "A woman is wearing a pair of gloves.",
+              "vietnamese": "Một người phụ nữ đang đeo một đôi găng tay.",
+              "image": "https://drive.google.com/thumbnail?id=1k13Vu7t9Tv0tKAHWR_O9Pl32X0JOcC3Y&sz=w1000",
+              "vocab": [
+                "a pair of: một đôi",
+                "gloves: găng tay",
+                "wear: đeo"
+              ]
+            },
+            {
+              "id": "i5B1mp1O6rjz-beIiBCoUyljUtIMSfQFeNv31QgQ1-8",
+              "english": "A woman is stacking dishes.",
+              "vietnamese": "Một người phụ nữ đang xếp chồng bát đĩa.",
+              "image": "https://drive.google.com/thumbnail?id=1k13Vu7t9Tv0tKAHWR_O9Pl32X0JOcC3Y&sz=w1000",
+              "vocab": [
+                "stack: xếp chồng",
+                "dishes: bát đĩa"
+              ]
+            },
+            {
+              "id": "oS7cC7-eFVhPCcSJXvUIUDEbheNmOaHUARzl6Bike5c",
+              "english": "A woman is carrying some trays.",
+              "vietnamese": "Một người phụ nữ đang bê một số chiếc khay.",
+              "image": "https://drive.google.com/thumbnail?id=1k13Vu7t9Tv0tKAHWR_O9Pl32X0JOcC3Y&sz=w1000",
+              "vocab": [
+                "carry: mang, bê",
+                "tray: cái khay"
+              ]
+            },
+            {
+              "id": "0A1LsNH-fxwCWvp0q4RGm16AUNh1reoI5CjXxzCLuBw",
+              "english": "A man is putting up a tent.",
+              "vietnamese": "Một người đàn ông đang dựng lều.",
+              "image": "https://drive.google.com/thumbnail?id=12K91ZEh4345zP_Goyc3FJKE1gdKyD2zk&sz=w1000",
+              "vocab": [
+                "put up: dựng lên",
+                "tent: lều"
+              ]
+            },
+            {
+              "id": "HK4SSrRC_rGpLTxz5AXdhiURdWpR_vJJZ16hndi1aaw",
+              "english": "A man is holding a piece of wood.",
+              "vietnamese": "Một người đàn ông đang cầm một miếng gỗ.",
+              "image": "https://drive.google.com/thumbnail?id=12K91ZEh4345zP_Goyc3FJKE1gdKyD2zk&sz=w1000",
+              "vocab": [
+                "hold: cầm, giữ",
+                "a piece of wood: một miếng gỗ"
+              ]
+            },
+            {
+              "id": "ccmAfpCiTbhuHwDYRYG70GbnvZDGASm08vrYOYzxw_Q",
+              "english": "A man is changing a tire.",
+              "vietnamese": "Một người đàn ông đang thay lốp xe.",
+              "image": "https://drive.google.com/thumbnail?id=12K91ZEh4345zP_Goyc3FJKE1gdKyD2zk&sz=w1000",
+              "vocab": [
+                "change: thay",
+                "tire: lốp xe"
+              ]
+            },
+            {
+              "id": "wL56lffgJKWnfAQyGR8wvfyPypydq7JiMY3soEPFfc0",
+              "english": "A man is clearing [an area] for a picnic table.",
+              "vietnamese": "Một người đàn ông đang dọn một khu vực để đặt bàn dã ngoại.",
+              "image": "https://drive.google.com/thumbnail?id=12K91ZEh4345zP_Goyc3FJKE1gdKyD2zk&sz=w1000",
+              "vocab": [
+                "clear: dọn dẹp, phát quang",
+                "area: khu vực",
+                "picnic table: bàn dã ngoại"
+              ]
+            },
+            {
+              "id": "fjZPxfpkPznbkIaQTD8arktS2oQuo4tuwgqHANeye-w",
+              "english": "A bag has been placed on the floor.",
+              "vietnamese": "Một chiếc túi đã được đặt trên sàn nhà.",
+              "image": "https://drive.google.com/thumbnail?id=1jJZKAHju2JVutK55Kbv8ymK2IyD4i7Uv&sz=w1000",
+              "vocab": [
+                "place: đặt",
+                "floor: sàn nhà"
+              ]
+            },
+            {
+              "id": "LLeoNLKzKZwejM7VEWL44NGLUZs8_xso_7cYGGbx4aU",
+              "english": "The woman is putting a note on the bulletin board.",
+              "vietnamese": "Người phụ nữ đang ghim một mẩu thông báo lên bảng tin.",
+              "image": "https://drive.google.com/thumbnail?id=1jJZKAHju2JVutK55Kbv8ymK2IyD4i7Uv&sz=w1000",
+              "vocab": [
+                "put ... on: đặt/ghim ... lên",
+                "note: mẩu ghi chú",
+                "bulletin board: bảng tin"
+              ]
+            },
+            {
+              "id": "dZP5wXbvJnOUdfIqHPpeu9eD1RCCqs-dvNomoKmCdoE",
+              "english": "A newspaper has been spread out on the carpet.",
+              "vietnamese": "Một tờ báo đã được trải ra trên thảm.",
+              "image": "https://drive.google.com/thumbnail?id=1jJZKAHju2JVutK55Kbv8ymK2IyD4i7Uv&sz=w1000",
+              "vocab": [
+                "newspaper: báo",
+                "spread out: trải ra",
+                "carpet: thảm"
+              ]
+            },
+            {
+              "id": "DmSDkMFGnMTOgBQwbgCcMKPH__DY45s0uk99jyn_IaA",
+              "english": "The woman is arranging pillows on a sofa.",
+              "vietnamese": "Người phụ nữ đang sắp xếp những chiếc gối trên ghế sofa.",
+              "image": "https://drive.google.com/thumbnail?id=1jJZKAHju2JVutK55Kbv8ymK2IyD4i7Uv&sz=w1000",
+              "vocab": [
+                "arrange: sắp xếp",
+                "pillow: gối",
+                "sofa: ghế sofa"
+              ]
+            },
+            {
+              "id": "rCkIus279N2KO8LhRSolu_VblrfMsRPGxoTJnWh-H1U",
+              "english": "She's eating in a picnic area.",
+              "vietnamese": "Cô ấy đang ăn uống tại khu vực dã ngoại.",
+              "image": "https://drive.google.com/thumbnail?id=1nt9gGOE5wVAQMjdxAPXXISb4_q-qg5sh&sz=w1000",
+              "vocab": [
+                "eat: ăn",
+                "picnic area: khu vực dã ngoại"
+              ]
+            },
+            {
+              "id": "JhB0PiefxWVsmFES1ssZniGn07Ve-XE8rSEckN0QLw4",
+              "english": "She's waiting in line at a food truck.",
+              "vietnamese": "Cô ấy đang xếp hàng tại một xe bán đồ ăn.",
+              "image": "https://drive.google.com/thumbnail?id=1nt9gGOE5wVAQMjdxAPXXISb4_q-qg5sh&sz=w1000",
+              "vocab": [
+                "wait in line: xếp hàng chờ",
+                "food truck: xe bán đồ ăn"
+              ]
+            },
+            {
+              "id": "IeJkQUaCr5LFDkHRU3Wl0Pm_Tcy7uM3My4ngyLp6lh0",
+              "english": "She's wiping off a bench.",
+              "vietnamese": "Cô ấy đang lau sạch một chiếc ghế băng.",
+              "image": "https://drive.google.com/thumbnail?id=1nt9gGOE5wVAQMjdxAPXXISb4_q-qg5sh&sz=w1000",
+              "vocab": [
+                "wipe off: lau sạch",
+                "bench: ghế băng"
+              ]
+            },
+            {
+              "id": "EbwAbuYnKvJ9imo5kfiuoDm_oWAZoBhUObbVQ556LQc",
+              "english": "She's throwing away a plate.",
+              "vietnamese": "Cô ấy đang vứt bỏ một chiếc đĩa.",
+              "image": "https://drive.google.com/thumbnail?id=1nt9gGOE5wVAQMjdxAPXXISb4_q-qg5sh&sz=w1000",
+              "vocab": [
+                "throw away: vứt bỏ",
+                "plate: đĩa"
+              ]
+            },
+            {
+              "id": "tSbnO8iKYpXCMMPe9VhT56i9B4DHUhyUCxQCYllxhFE",
+              "english": "The man is brushing snow off the roof of a car.",
+              "vietnamese": "Người đàn ông đang phủi tuyết khỏi nóc ô tô.",
+              "image": "https://drive.google.com/thumbnail?id=1sNALwO52dy7DqLFlDdYTZTPQcqJnG8UN&sz=w1000",
+              "vocab": [
+                "brush ... off: phủi ... khỏi",
+                "snow: tuyết",
+                "roof: nóc",
+                "car: ô tô"
+              ]
+            },
+            {
+              "id": "KegErzVMDHG40UpVl0LiODRyoWxqgbudJ6MRObxn0e8",
+              "english": "The man is standing in the snow beside a car.",
+              "vietnamese": "Người đàn ông đang đứng trên tuyết bên cạnh một chiếc ô tô.",
+              "image": "https://drive.google.com/thumbnail?id=1sNALwO52dy7DqLFlDdYTZTPQcqJnG8UN&sz=w1000",
+              "vocab": [
+                "stand: đứng",
+                "snow: tuyết",
+                "beside: bên cạnh"
+              ]
+            },
+            {
+              "id": "P0FztE8DwprvE3DAXxXXL9rpMnRG_IWuquSyRdep9i4",
+              "english": "The man is shoveling snow from a walkway.",
+              "vietnamese": "Người đàn ông đang xúc tuyết khỏi lối đi.",
+              "image": "https://drive.google.com/thumbnail?id=1sNALwO52dy7DqLFlDdYTZTPQcqJnG8UN&sz=w1000",
+              "vocab": [
+                "shovel: xúc bằng xẻng",
+                "snow: tuyết",
+                "walkway: lối đi"
+              ]
+            },
+            {
+              "id": "bO3NlqCUfhk9GBKD823iAhk_rBB0V1s6r0VXmfS3hG4",
+              "english": "The man is running through the snow.",
+              "vietnamese": "Người đàn ông đang chạy xuyên qua lớp tuyết.",
+              "image": "https://drive.google.com/thumbnail?id=1sNALwO52dy7DqLFlDdYTZTPQcqJnG8UN&sz=w1000",
+              "vocab": [
+                "run: chạy",
+                "through: xuyên qua",
+                "snow: tuyết"
+              ]
+            },
+            {
+              "id": "trEGF3AJ4OpMhsb67ZRhG7hZPpVJS_UUOrfj_IOhUnU",
+              "english": "She's inserting a cord into an outlet.",
+              "vietnamese": "Cô ấy đang cắm dây điện vào ổ cắm.",
+              "image": "https://drive.google.com/thumbnail?id=16vR71pUBKN_vZqcOy9tzzhJBlA4R2Y6k&sz=w1000",
+              "vocab": [
+                "insert ... into: cắm/đưa ... vào",
+                "cord: dây điện",
+                "outlet: ổ cắm"
+              ]
+            },
+            {
+              "id": "i6UA8Yvn1840hWYPR6yd7uXbOtSN6mVw32dZH6PvBYw",
+              "english": "She's pressing a button on a machine.",
+              "vietnamese": "Cô ấy đang nhấn một nút trên máy.",
+              "image": "https://drive.google.com/thumbnail?id=16vR71pUBKN_vZqcOy9tzzhJBlA4R2Y6k&sz=w1000",
+              "vocab": [
+                "press: nhấn",
+                "button: nút bấm",
+                "machine: máy móc"
+              ]
+            },
+            {
+              "id": "jVerHCq3-gU0Yk-AGW_AuAGp1056rFjrRFL2WHhhoUk",
+              "english": "She's gripping the handle of a drawer.",
+              "vietnamese": "Cô ấy đang nắm tay cầm của ngăn kéo.",
+              "image": "https://drive.google.com/thumbnail?id=16vR71pUBKN_vZqcOy9tzzhJBlA4R2Y6k&sz=w1000",
+              "vocab": [
+                "grip: nắm chặt",
+                "handle: tay cầm",
+                "drawer: ngăn kéo"
+              ]
+            },
+            {
+              "id": "xeWscrTxvjj7mGp2VbOeOPL6r4vEuYpfKv7O99xOah4",
+              "english": "She's tacking a notice onto the wall.",
+              "vietnamese": "Cô ấy đang ghim một thông báo lên tường.",
+              "image": "https://drive.google.com/thumbnail?id=16vR71pUBKN_vZqcOy9tzzhJBlA4R2Y6k&sz=w1000",
+              "vocab": [
+                "tack ... onto: ghim ... lên",
+                "notice: thông báo",
+                "wall: tường"
+              ]
+            },
+            {
+              "id": "YMDvqpn4QHVt46pA8U7FsJlYQqYaTtgVw6NobkM-iGQ",
+              "english": "She's cleaning an oven.",
+              "vietnamese": "Cô ấy đang lau chùi lò nướng.",
+              "image": "https://drive.google.com/thumbnail?id=1KO3sh6r2AKrQNAqXY6_FaMPhF8jUDvZW&sz=w1000",
+              "vocab": [
+                "clean: lau chùi",
+                "oven: lò nướng"
+              ]
+            },
+            {
+              "id": "gDLZjmPS6NnxYyCCwTxGCYSEH1-bGMjIIsXzcXUutx8",
+              "english": "She's moving a pot.",
+              "vietnamese": "Cô ấy đang di chuyển một chiếc nồi.",
+              "image": "https://drive.google.com/thumbnail?id=1KO3sh6r2AKrQNAqXY6_FaMPhF8jUDvZW&sz=w1000",
+              "vocab": [
+                "move: di chuyển",
+                "pot: nồi"
+              ]
+            },
+            {
+              "id": "kkc05rPAVdRiH6kdrhe1UfQSiyTvEl7XH0F_lgAmRAE",
+              "english": "She's opening a cabinet.",
+              "vietnamese": "Cô ấy đang mở tủ.",
+              "image": "https://drive.google.com/thumbnail?id=1KO3sh6r2AKrQNAqXY6_FaMPhF8jUDvZW&sz=w1000",
+              "vocab": [
+                "open: mở",
+                "cabinet: tủ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EHKsaFaNmyDm-HJX59OYnEvnQOvkF_Seu6gKLJQA-uE",
+          "name": "Information Questions - Part 1",
+          "totalSentences": 120,
+          "sentences": [
+            {
+              "id": "8P0W8Qs9a79WFDsWdLhjXGK0swYyIAVeQu-VCf2fkXo",
+              "english": "Where is the conference being held?",
+              "vietnamese": "Hội nghị đang được tổ chức ở đâu?",
+              "image": "",
+              "vocab": [
+                "conference: hội nghị",
+                "be held: được tổ chức"
+              ]
+            },
+            {
+              "id": "dCICncPkG6hSXWoeOo6OYhCvPGxE8diSTjQrNDrfVlQ",
+              "english": "A three-day vacation.",
+              "vietnamese": "Một kỳ nghỉ kéo dài ba ngày.",
+              "image": "",
+              "vocab": [
+                "three-day: kéo dài ba ngày",
+                "vacation: kỳ nghỉ"
+              ]
+            },
+            {
+              "id": "djjqdQPjQUjzU1xlQyEScv2u8S84l7-UbFalG9UPZnY",
+              "english": "At the Riverview Hotel.",
+              "vietnamese": "Tại khách sạn Riverview.",
+              "image": "",
+              "vocab": [
+                "hotel: khách sạn"
+              ]
+            },
+            {
+              "id": "mZODILC9T63boYsM6CGTSTMM-6MbZJPgV-5zgNJMUeI",
+              "english": "In the supply cabinet.",
+              "vietnamese": "Trong tủ đựng vật tư.",
+              "image": "",
+              "vocab": [
+                "supply: vật tư",
+                "supply cabinet: tủ đựng vật tư"
+              ]
+            },
+            {
+              "id": "qV6C0wn62cYuiJBHUVNxnyh0jYzW9sJHwRPIYCYvJRc",
+              "english": "When does the warehouse manager arrive?",
+              "vietnamese": "Khi nào quản lý kho hàng đến?",
+              "image": "",
+              "vocab": [
+                "warehouse: kho hàng",
+                "warehouse manager: quản lý kho hàng",
+                "arrive: đến"
+              ]
+            },
+            {
+              "id": "uItO_rvgRl3uoYCwQ7LwQ04loRg0IkZhfTzD0IQgJX8",
+              "english": "Sure, no problem.",
+              "vietnamese": "Chắc chắn rồi, không vấn đề gì.",
+              "image": "",
+              "vocab": [
+                "sure: chắc chắn rồi",
+                "no problem: không vấn đề gì"
+              ]
+            },
+            {
+              "id": "9Obt-ei79MLvt2CN4sLI4JWQxH1zDuE3SdlYOlLGlXQ",
+              "english": "About 12 shipping boxes.",
+              "vietnamese": "Khoảng 12 thùng hàng vận chuyển.",
+              "image": "",
+              "vocab": [
+                "about: khoảng",
+                "shipping box: thùng đóng hàng vận chuyển"
+              ]
+            },
+            {
+              "id": "77rg982ZhLoPWNe5caurXWYLcIm46iTpQYa2dnu9E2I",
+              "english": "Not until this afternoon.",
+              "vietnamese": "Phải đến chiều nay.",
+              "image": "",
+              "vocab": [
+                "not until: mãi cho đến, phải đến",
+                "this afternoon: chiều nay"
+              ]
+            },
+            {
+              "id": "xl0qH50x95teNnMsfm64UT4ok3BMxbTDCFc6Eabxz9Q",
+              "english": "Who sent the meeting minutes to the accounting department?",
+              "vietnamese": "Ai đã gửi biên bản cuộc họp cho phòng kế toán?",
+              "image": "",
+              "vocab": [
+                "meeting minutes: biên bản cuộc họp",
+                "accounting department: phòng kế toán",
+                "send ... to: gửi ... cho"
+              ]
+            },
+            {
+              "id": "P0kV9R29FvBBqwzy3t1P0j2ARm1eKootOgykZUNdyPA",
+              "english": "Our office assistant.",
+              "vietnamese": "Trợ lý văn phòng của chúng ta.",
+              "image": "",
+              "vocab": [
+                "office assistant: trợ lý văn phòng"
+              ]
+            },
+            {
+              "id": "rn3-zHAiEzOD51VHC6u7k9ICGiiC5TssI_tAK20RghY",
+              "english": "They have a savings account.",
+              "vietnamese": "Họ có một tài khoản tiết kiệm.",
+              "image": "",
+              "vocab": [
+                "savings account: tài khoản tiết kiệm"
+              ]
+            },
+            {
+              "id": "XsJ2PFtxOuwF3HuazCEcgbjfUT4EZBO0x7S0EPdrccQ",
+              "english": "Cash and credit cards.",
+              "vietnamese": "Tiền mặt và thẻ tín dụng.",
+              "image": "",
+              "vocab": [
+                "cash: tiền mặt",
+                "credit card: thẻ tín dụng"
+              ]
+            },
+            {
+              "id": "IhDpOfq3pYD1QIzDAGfoZxjZrKJszG8zKmwUlWvgIus",
+              "english": "What time can I pick up my glasses?",
+              "vietnamese": "Tôi có thể đến lấy kính vào lúc mấy giờ?",
+              "image": "",
+              "vocab": [
+                "what time: lúc mấy giờ",
+                "pick up: đến lấy",
+                "glasses: kính mắt"
+              ]
+            },
+            {
+              "id": "NzOAls_PTvNajzODgZfImFpHPOGjnXjN9ah_KmDfnKE",
+              "english": "No, it's not very heavy.",
+              "vietnamese": "Không, nó không nặng lắm.",
+              "image": "",
+              "vocab": [
+                "heavy: nặng"
+              ]
+            },
+            {
+              "id": "V_CX9HZAfFVyiJcIvbOHBWVfTX9ZWT8dkRF3Gdtn3u8",
+              "english": "About 20 meters.",
+              "vietnamese": "Khoảng 20 mét.",
+              "image": "",
+              "vocab": [
+                "about: khoảng",
+                "meter: mét"
+              ]
+            },
+            {
+              "id": "qBleHzCE2Uf6ScTvbs17XkRZIKX_u28aFE3idsp7ryQ",
+              "english": "We close at 6:00.",
+              "vietnamese": "Chúng tôi đóng cửa lúc 6 giờ.",
+              "image": "",
+              "vocab": [
+                "close: đóng cửa"
+              ]
+            },
+            {
+              "id": "iYDX9K2xJo3CwFNafNjOuFLHWfUbtvN4NH0EEuyMUpw",
+              "english": "Which meeting room did you tell the interns to go to?",
+              "vietnamese": "Bạn đã bảo các thực tập sinh đến phòng họp nào?",
+              "image": "",
+              "vocab": [
+                "meeting room: phòng họp",
+                "intern: thực tập sinh",
+                "tell someone to do something: bảo ai làm gì"
+              ]
+            },
+            {
+              "id": "DVAXg_0ivoJkvdmg0qPyetSr27Ofcx4ORZ11tHQbcyk",
+              "english": "The Jefferson Room.",
+              "vietnamese": "Phòng Jefferson.",
+              "image": "",
+              "vocab": [
+                "room: phòng"
+              ]
+            },
+            {
+              "id": "MWirCgK0RegrhHrGE2Yp2kDrVxoUjm61maaHK9dES60",
+              "english": "The meeting was fun, thanks.",
+              "vietnamese": "Cuộc họp rất vui, cảm ơn bạn.",
+              "image": "",
+              "vocab": [
+                "meeting: cuộc họp",
+                "fun: vui vẻ, thú vị"
+              ]
+            },
+            {
+              "id": "_r9C3r89jk8Yb-H5VMQ1dpAq5_u7Nrjl3mAPsrBByiw",
+              "english": "Yes, it's a conference call.",
+              "vietnamese": "Vâng, đó là một cuộc họp qua điện thoại.",
+              "image": "",
+              "vocab": [
+                "conference call: cuộc họp qua điện thoại"
+              ]
+            },
+            {
+              "id": "1ucKkjfljxvUwAvWaAHg1NqJmi0aJK842xZ2uHENjg0",
+              "english": "Why aren't there any brochures in the lobby?",
+              "vietnamese": "Tại sao không có tờ giới thiệu nào ở sảnh?",
+              "image": "",
+              "vocab": [
+                "brochure: tờ giới thiệu, tập sách quảng cáo",
+                "lobby: sảnh"
+              ]
+            },
+            {
+              "id": "WA65sGGMcEvcmodQD3St8lv_bDKeNTjHufIGsx3D11E",
+              "english": "No, I haven't received my confirmation email yet.",
+              "vietnamese": "Không, tôi vẫn chưa nhận được email xác nhận.",
+              "image": "",
+              "vocab": [
+                "receive: nhận",
+                "confirmation email: email xác nhận",
+                "not ... yet: vẫn chưa"
+              ]
+            },
+            {
+              "id": "-8P-ALm-vsj_7kx3UslkuoEKS88DHfDgeWMIMEGNYbo",
+              "english": "My winter coat.",
+              "vietnamese": "Áo khoác mùa đông của tôi.",
+              "image": "",
+              "vocab": [
+                "winter coat: áo khoác mùa đông"
+              ]
+            },
+            {
+              "id": "GCBNMRSrhGy-oPQXFpWXyF74J31xoYR9zMLSnip3JLg",
+              "english": "Because someone just took the last one.",
+              "vietnamese": "Vì ai đó vừa lấy tờ cuối cùng rồi.",
+              "image": "",
+              "vocab": [
+                "someone: ai đó",
+                "just: vừa mới",
+                "the last one: cái cuối cùng"
+              ]
+            },
+            {
+              "id": "fklxoQoUVxaZl3zdW-e9JoaEQayCKPJc3jtFW_El7FY",
+              "english": "What's the process for submitting my expense report?",
+              "vietnamese": "Quy trình nộp báo cáo chi phí của tôi như thế nào?",
+              "image": "",
+              "vocab": [
+                "process: quy trình",
+                "submit: nộp",
+                "expense report: báo cáo chi phí"
+              ]
+            },
+            {
+              "id": "SLUe7sR2fRt3tagDSFEYvAeIlQiOYCEBRAV5mbAxyj4",
+              "english": "You send it to the finance department.",
+              "vietnamese": "Bạn gửi nó cho phòng tài chính.",
+              "image": "",
+              "vocab": [
+                "send ... to: gửi ... cho",
+                "finance department: phòng tài chính"
+              ]
+            },
+            {
+              "id": "awKMvnnb6IINYBJg6q4-P8hYGIukhQCAAKh7zPWlrkU",
+              "english": "The end of the day.",
+              "vietnamese": "Cuối ngày.",
+              "image": "",
+              "vocab": [
+                "the end of the day: cuối ngày"
+              ]
+            },
+            {
+              "id": "oyKCfDLUDUkzdEQ1Zk9k_QlfmcDcnXPGv3YULclZ7Fo",
+              "english": "That's correct.",
+              "vietnamese": "Điều đó chính xác.",
+              "image": "",
+              "vocab": [
+                "correct: chính xác, đúng"
+              ]
+            },
+            {
+              "id": "BeudsUMv9b9CdB4tqCb1Rq0fd0GJuBc7AUaf4_9O4Pw",
+              "english": "How often do you charge this device?",
+              "vietnamese": "Bạn sạc thiết bị này bao lâu một lần?",
+              "image": "",
+              "vocab": [
+                "how often: bao lâu một lần",
+                "charge: sạc pin",
+                "device: thiết bị"
+              ]
+            },
+            {
+              "id": "hk2bGjd6jNnnksroq4YIKC50OyRq92ZGz9YX2NQs-v8",
+              "english": "Whenever the light turns red.",
+              "vietnamese": "Bất cứ khi nào đèn chuyển sang màu đỏ.",
+              "image": "",
+              "vocab": [
+                "whenever: bất cứ khi nào",
+                "light: đèn",
+                "turn red: chuyển sang màu đỏ"
+              ]
+            },
+            {
+              "id": "bxo0XNzFENki7_ilKViPr68y2PxVxn1DG0lDB3utz30",
+              "english": "A wireless one.",
+              "vietnamese": "Một loại không dây.",
+              "image": "",
+              "vocab": [
+                "wireless: không dây"
+              ]
+            },
+            {
+              "id": "morD16e5YrGG53Bk9xLRpeHP7xiGLmGFZX8qq_iTpuA",
+              "english": "At the hardware store.",
+              "vietnamese": "Tại cửa hàng dụng cụ và đồ kim khí.",
+              "image": "",
+              "vocab": [
+                "hardware store: cửa hàng dụng cụ và đồ kim khí"
+              ]
+            },
+            {
+              "id": "geaUui5yvUFvJ1LTT1m4CKeXw-ImGy5B7JYvkM0xK6o",
+              "english": "How are we going to fit the extra supplies in that closet?",
+              "vietnamese": "Chúng ta sẽ làm thế nào để chứa thêm số vật tư đó trong tủ?",
+              "image": "",
+              "vocab": [
+                "fit ... in: xếp vừa ... vào",
+                "extra supplies: vật tư bổ sung",
+                "closet: tủ chứa đồ"
+              ]
+            },
+            {
+              "id": "kfh_fQ-_a8rkFJm4nLr47GUDB3zDB1YvlqKaEiNjod0",
+              "english": "I've already read them.",
+              "vietnamese": "Tôi đã đọc chúng rồi.",
+              "image": "",
+              "vocab": [
+                "already: đã ... rồi",
+                "read: đọc"
+              ]
+            },
+            {
+              "id": "VxyNE_H7H4fWhQM8SnyezpqUf4L6YuCUT-QFAekKOOA",
+              "english": "Natalie's in charge of supplies.",
+              "vietnamese": "Natalie phụ trách vật tư.",
+              "image": "",
+              "vocab": [
+                "be in charge of: chịu trách nhiệm, phụ trách",
+                "supplies: vật tư"
+              ]
+            },
+            {
+              "id": "f6711Zl0_XaAk-L2ORB3JSwHSy4kfcdQrsBvBoJa3zs",
+              "english": "It's the door at the end of the hallway.",
+              "vietnamese": "Đó là cánh cửa ở cuối hành lang.",
+              "image": "",
+              "vocab": [
+                "at the end of: ở cuối",
+                "hallway: hành lang"
+              ]
+            },
+            {
+              "id": "5kFWTPa3soyoo5xW1PihRaziYFHXdxFnlhb9exK8hF4",
+              "english": "When are you going to choose a new project manager?",
+              "vietnamese": "Khi nào bạn sẽ chọn một quản lý dự án mới?",
+              "image": "",
+              "vocab": [
+                "choose: lựa chọn",
+                "project manager: quản lý dự án"
+              ]
+            },
+            {
+              "id": "S0s8jAZoGc_PsZYny-Gemv_Nh-H-I7px6gSf--qa9fc",
+              "english": "The projector's not working correctly.",
+              "vietnamese": "Máy chiếu đang hoạt động không bình thường.",
+              "image": "",
+              "vocab": [
+                "projector: máy chiếu",
+                "work correctly: hoạt động bình thường"
+              ]
+            },
+            {
+              "id": "qSLuv2AEhHWiw6_9ZEGBPStsHVWKM5XJYvrF28AHMNE",
+              "english": "Next to the front entrance.",
+              "vietnamese": "Ngay cạnh lối vào chính.",
+              "image": "",
+              "vocab": [
+                "next to: bên cạnh",
+                "front entrance: lối vào phía trước, lối vào chính"
+              ]
+            },
+            {
+              "id": "l0FGNyjoDB2o3Ssk6k4nV5_scZoZl0eNoWyRDe9f41Q",
+              "english": "I'm really busy this week.",
+              "vietnamese": "Tôi thực sự rất bận trong tuần này.",
+              "image": "",
+              "vocab": [
+                "be busy: bận rộn",
+                "this week: tuần này"
+              ]
+            },
+            {
+              "id": "tlRST3DPv5kMKr9YsTl98t0ElZpx6TXBD2i65t6FASA",
+              "english": "Who should I talk to about getting a ticket to Bangkok?",
+              "vietnamese": "Tôi nên nói chuyện với ai về việc mua vé đi Bangkok?",
+              "image": "",
+              "vocab": [
+                "talk to someone about something: nói chuyện với ai về việc gì",
+                "get a ticket: mua vé"
+              ]
+            },
+            {
+              "id": "rCp3FgaWgF4tP4NL04gbei6r-icEzqP0qulYCLrLoNc",
+              "english": "How about after the conference?",
+              "vietnamese": "Sau hội nghị thì sao?",
+              "image": "",
+              "vocab": [
+                "how about: ... thì sao",
+                "conference: hội nghị"
+              ]
+            },
+            {
+              "id": "ViAcLcDACRRlZz2sJHw37Tq0l4Ahmt0MrcgoxyYH21k",
+              "english": "The agent at the ticket counter.",
+              "vietnamese": "Nhân viên tại quầy bán vé.",
+              "image": "",
+              "vocab": [
+                "agent: nhân viên, đại lý",
+                "ticket counter: quầy bán vé"
+              ]
+            },
+            {
+              "id": "vmzkyltr8R7oh04BGp8xYX2J6TjEGT61e-kcknRstMU",
+              "english": "In front of the theater.",
+              "vietnamese": "Phía trước nhà hát.",
+              "image": "",
+              "vocab": [
+                "in front of: phía trước",
+                "theater: nhà hát"
+              ]
+            },
+            {
+              "id": "sFJZZDz6tx_ygrP6Dm0TP4yFk0wtqcE_yaCQxaSkNaI",
+              "english": "How often does the store offer a sales promotion?",
+              "vietnamese": "Cửa hàng tổ chức chương trình khuyến mãi bao lâu một lần?",
+              "image": "",
+              "vocab": [
+                "how often: bao lâu một lần",
+                "offer a sales promotion: triển khai chương trình khuyến mãi",
+                "sales promotion: chương trình khuyến mãi"
+              ]
+            },
+            {
+              "id": "aqPnxnvaSbHB7g0dkF___NeOiEVi9br4mcOKnMfxv-4",
+              "english": "A discount on appliances.",
+              "vietnamese": "Chương trình giảm giá các thiết bị gia dụng.",
+              "image": "",
+              "vocab": [
+                "discount: khoản giảm giá",
+                "appliance: thiết bị gia dụng",
+                "discount on: giảm giá đối với"
+              ]
+            },
+            {
+              "id": "YRRIhj9UTZEkBU71vUWrMWB89yPmUOTyTSVxMu8Fbuc",
+              "english": "Sure, I can buy some.",
+              "vietnamese": "Được chứ, tôi có thể mua một ít.",
+              "image": "",
+              "vocab": [
+                "sure: được chứ",
+                "buy: mua"
+              ]
+            },
+            {
+              "id": "GiLXNHzcnGLrHowyl-x3EhM-41kSoyyYVk6EbU0PE-Q",
+              "english": "Every three months.",
+              "vietnamese": "Ba tháng một lần.",
+              "image": "",
+              "vocab": [
+                "every three months: ba tháng một lần"
+              ]
+            },
+            {
+              "id": "ljD9aHIeVubGyntUS8LZqQHHjPOqVIehExaA7TSlk9g",
+              "english": "Where is the book reading going to take place?",
+              "vietnamese": "Buổi đọc sách sẽ diễn ra ở đâu?",
+              "image": "",
+              "vocab": [
+                "book reading: buổi đọc sách",
+                "take place: diễn ra"
+              ]
+            },
+            {
+              "id": "J4HzkFn4IbZpG6D5bHTTS-etBeAm4e_sHdyp7m9b-PQ",
+              "english": "Sure, I can give you a tour later.",
+              "vietnamese": "Được chứ, tôi có thể dẫn bạn đi tham quan sau.",
+              "image": "",
+              "vocab": [
+                "give someone a tour: dẫn ai đi tham quan",
+                "later: sau đó"
+              ]
+            },
+            {
+              "id": "6iy48DRvltLhX037YPIsYVc-cBdtLz9IqBL-Y7XpYAQ",
+              "english": "At the library.",
+              "vietnamese": "Tại thư viện.",
+              "image": "",
+              "vocab": [
+                "library: thư viện"
+              ]
+            },
+            {
+              "id": "oY0WtGtTwA1St-LLG1x6snO1m3aavWpm46QOkBju7VA",
+              "english": "It lasts a while.",
+              "vietnamese": "Nó kéo dài một lúc.",
+              "image": "",
+              "vocab": [
+                "last: kéo dài",
+                "a while: một khoảng thời gian"
+              ]
+            },
+            {
+              "id": "dBk3IqfC1A4L6gOh1bFX6bmdmgQvInSsskmcIrfW5fE",
+              "english": "When's the bus going to be here?",
+              "vietnamese": "Khi nào xe buýt sẽ đến đây?",
+              "image": "",
+              "vocab": [
+                "bus: xe buýt",
+                "be here: có mặt tại đây"
+              ]
+            },
+            {
+              "id": "3bTc0mWMzQDzVZYRuocCqqZTv7kZmvdeCNM1CZ2W0CE",
+              "english": "A round trip ticket.",
+              "vietnamese": "Một vé khứ hồi.",
+              "image": "",
+              "vocab": [
+                "round trip: chuyến đi khứ hồi",
+                "round trip ticket: vé khứ hồi"
+              ]
+            },
+            {
+              "id": "QjIl5mVI-erhyM5gm5Q_LY6x1YXDPPIRBIwLsz-2KFI",
+              "english": "Let's break for lunch.",
+              "vietnamese": "Chúng ta hãy nghỉ để ăn trưa.",
+              "image": "",
+              "vocab": [
+                "let's: chúng ta hãy",
+                "break for lunch: nghỉ ăn trưa"
+              ]
+            },
+            {
+              "id": "YifPIPnk-a0sZtKN9UxSG-pN_vBJQxG_F2pUnSTr5ys",
+              "english": "At 3:30 p.m.",
+              "vietnamese": "Lúc 3 giờ 30 chiều.",
+              "image": "",
+              "vocab": [
+                "p.m.: sau 12 giờ trưa"
+              ]
+            },
+            {
+              "id": "X_lJs21TP4vDvhNk77_wOPh5J78bJ8TQTUixhiUVpg0",
+              "english": "Why haven't the renovations been completed yet?",
+              "vietnamese": "Tại sao việc cải tạo vẫn chưa được hoàn thành?",
+              "image": "",
+              "vocab": [
+                "renovation: việc cải tạo, sửa sang",
+                "complete: hoàn thành",
+                "not ... yet: vẫn chưa"
+              ]
+            },
+            {
+              "id": "Ka65QeO6oGIktnWcMO7ZOea54b87qvNahyvsRG1Dz50",
+              "english": "It's on the top shelf.",
+              "vietnamese": "Nó ở trên ngăn kệ trên cùng.",
+              "image": "",
+              "vocab": [
+                "shelf: ngăn kệ",
+                "top shelf: ngăn kệ trên cùng"
+              ]
+            },
+            {
+              "id": "b4dEiU-b6yF-xGjIpjWcCL3qNach2FWof5tz5Dno1XA",
+              "english": "Because the materials were delayed.",
+              "vietnamese": "Vì nguyên vật liệu được chuyển đến muộn.",
+              "image": "",
+              "vocab": [
+                "material: nguyên vật liệu",
+                "be delayed: bị trì hoãn, chậm trễ"
+              ]
+            },
+            {
+              "id": "zu3lnHKPHM9JjUD5vOOr4jRJG5YFFqCP2f4TvG9cCUI",
+              "english": "Some guests haven't received an invitation.",
+              "vietnamese": "Một số khách mời vẫn chưa nhận được thư mời.",
+              "image": "",
+              "vocab": [
+                "guest: khách mời",
+                "receive: nhận",
+                "invitation: thư mời"
+              ]
+            },
+            {
+              "id": "MUQRfH7tgQureRUtN1PEsK-F9kH1S_fZ57MMK6USsE0",
+              "english": "Which parking area should we use?",
+              "vietnamese": "Chúng ta nên sử dụng khu vực đỗ xe nào?",
+              "image": "",
+              "vocab": [
+                "parking area: khu vực đỗ xe"
+              ]
+            },
+            {
+              "id": "EXbh-Dx-4RXibapy6emu7Vt-HdlQ1KGBd1at94-NlsA",
+              "english": "The fee is $15.",
+              "vietnamese": "Mức phí là 15 đô la.",
+              "image": "",
+              "vocab": [
+                "fee: khoản phí"
+              ]
+            },
+            {
+              "id": "jNf68cZ1PIGqIK3S_BLORGK3jtWT-B1f1PLkpCYPX6U",
+              "english": "About a 20-minute delay.",
+              "vietnamese": "Chậm trễ khoảng 20 phút.",
+              "image": "",
+              "vocab": [
+                "delay: sự chậm trễ",
+                "20-minute: kéo dài 20 phút"
+              ]
+            },
+            {
+              "id": "rMxeKcAVm0hkUhIR4Pb8KDHVLl3FBGH3sgRrd8LrZ6M",
+              "english": "The one by Smith's Pharmacy.",
+              "vietnamese": "Khu vực cạnh nhà thuốc Smith.",
+              "image": "",
+              "vocab": [
+                "by: bên cạnh",
+                "pharmacy: nhà thuốc"
+              ]
+            },
+            {
+              "id": "mV8iRmhUP7ZesSYoOuRS0oKk_Ibh3iLG0hAiCbH0YQc",
+              "english": "Why is the company discontinuing its newsletter?",
+              "vietnamese": "Tại sao công ty ngừng phát hành bản tin?",
+              "image": "",
+              "vocab": [
+                "discontinue: ngừng cung cấp, ngừng phát hành",
+                "newsletter: bản tin định kỳ"
+              ]
+            },
+            {
+              "id": "K5XNs-6wwrYKLvkhBDbhPKYhvzWGtVB2JG3WwCifWIQ",
+              "english": "Only the print version.",
+              "vietnamese": "Chỉ có phiên bản in thôi.",
+              "image": "",
+              "vocab": [
+                "print version: phiên bản in",
+                "version: phiên bản"
+              ]
+            },
+            {
+              "id": "14S51Tv2hvyPJtp0slZI74P5DT1hn5K_Iz_HNhUsofI",
+              "english": "Two to three times per week.",
+              "vietnamese": "Hai đến ba lần mỗi tuần.",
+              "image": "",
+              "vocab": [
+                "two to three times: hai đến ba lần",
+                "per week: mỗi tuần"
+              ]
+            },
+            {
+              "id": "_sxEJFWdCKe2pNrWvzIcrS6tATRCtO4K0fJTMiO7c48",
+              "english": "How far is the main office building?",
+              "vietnamese": "Tòa nhà văn phòng chính cách đây bao xa?",
+              "image": "",
+              "vocab": [
+                "how far: bao xa",
+                "main office: văn phòng chính",
+                "office building: tòa nhà văn phòng"
+              ]
+            },
+            {
+              "id": "pFJZozZ3GRvkMuI7enKQytuvW0szui2sCDOWSsEe-3o",
+              "english": "Who's going out for lunch?",
+              "vietnamese": "Ai sẽ ra ngoài ăn trưa?",
+              "image": "",
+              "vocab": [
+                "go out: ra ngoài",
+                "go out for lunch: ra ngoài ăn trưa"
+              ]
+            },
+            {
+              "id": "7omELkhhbMgrYOOEnrPkACX9-On6Mc4SqaKu6QeIKwE",
+              "english": "I enjoyed that book too.",
+              "vietnamese": "Tôi cũng thích cuốn sách đó.",
+              "image": "",
+              "vocab": [
+                "enjoy: yêu thích, tận hưởng",
+                "too: cũng"
+              ]
+            },
+            {
+              "id": "gji_7tVfbSq6CuhQPbqaL9HhogxYD8X--yWnMBsKP6s",
+              "english": "I'll be leaving work before then.",
+              "vietnamese": "Tôi sẽ rời chỗ làm trước thời điểm đó.",
+              "image": "",
+              "vocab": [
+                "leave work: rời chỗ làm, tan làm",
+                "before then: trước thời điểm đó"
+              ]
+            },
+            {
+              "id": "JWKwBjSV-2g_Qov7h2xMmFZiy9bnVd6aHsTZFH929as",
+              "english": "What are you doing this weekend?",
+              "vietnamese": "Bạn định làm gì vào cuối tuần này?",
+              "image": "",
+              "vocab": [
+                "this weekend: cuối tuần này"
+              ]
+            },
+            {
+              "id": "QyZwL8y7dzy8fTH24CdHkc78EFLOshTZ8kYPBGcwHfI",
+              "english": "When will you finish updating the sales data?",
+              "vietnamese": "Khi nào bạn sẽ hoàn thành việc cập nhật dữ liệu bán hàng?",
+              "image": "",
+              "vocab": [
+                "finish doing something: hoàn thành việc gì",
+                "update: cập nhật",
+                "sales data: dữ liệu bán hàng"
+              ]
+            },
+            {
+              "id": "1tDIJxOLKWpX0m_4iCMVt1sXV7Q3jZ7fSFODkJKhd-0",
+              "english": "I'm waiting for information from one more store.",
+              "vietnamese": "Tôi đang chờ thông tin từ một cửa hàng nữa.",
+              "image": "",
+              "vocab": [
+                "wait for: chờ đợi",
+                "information: thông tin",
+                "one more: thêm một"
+              ]
+            },
+            {
+              "id": "_miJsQ6iY5uygzScKFlSOtCV6-3D5wuXCp9ANnGOSQ8",
+              "english": "In the top drawer.",
+              "vietnamese": "Trong ngăn kéo trên cùng.",
+              "image": "",
+              "vocab": [
+                "drawer: ngăn kéo",
+                "top drawer: ngăn kéo trên cùng"
+              ]
+            },
+            {
+              "id": "8u1dqr20dJYfTuBn5d_kLRt543GoYmn8bywmm1LpKUU",
+              "english": "Sales increased by 5%.",
+              "vietnamese": "Doanh số đã tăng 5%.",
+              "image": "",
+              "vocab": [
+                "sales: doanh số",
+                "increase by: tăng thêm một lượng, tăng bao nhiêu"
+              ]
+            },
+            {
+              "id": "FEqyqxqrkLZvtOWV-ix7et2q-rkF7yrAHBA5bDYd8f8",
+              "english": "Who's leading the planning session tomorrow?",
+              "vietnamese": "Ai sẽ chủ trì buổi lập kế hoạch ngày mai?",
+              "image": "",
+              "vocab": [
+                "lead: dẫn dắt, chủ trì",
+                "planning session: buổi lập kế hoạch"
+              ]
+            },
+            {
+              "id": "m_pnd3W1psX_1OXippNzOXem0xcnY7Gn7KXdGDLUPO0",
+              "english": "Leadership strategies.",
+              "vietnamese": "Các chiến lược lãnh đạo.",
+              "image": "",
+              "vocab": [
+                "leadership: khả năng lãnh đạo",
+                "strategy: chiến lược"
+              ]
+            },
+            {
+              "id": "FE8UJsdfozjS90HrsaSmbWaz6oVHtQlHAoRPOO9f_7s",
+              "english": "I'll be out of the office.",
+              "vietnamese": "Tôi sẽ không có mặt tại văn phòng.",
+              "image": "",
+              "vocab": [
+                "be out of the office: không có mặt tại văn phòng"
+              ]
+            },
+            {
+              "id": "OWSa20TqhQvD3ILQBhfOpEOpzRYw5LClyNhUfga3Aeo",
+              "english": "Just a few hours.",
+              "vietnamese": "Chỉ vài giờ thôi.",
+              "image": "",
+              "vocab": [
+                "just: chỉ",
+                "a few hours: vài giờ"
+              ]
+            },
+            {
+              "id": "zpSR5Gh8i2Z4SHlHvfg_3-4CYk0_91rQVmMkzQtC4rY",
+              "english": "Where's the coffee maker?",
+              "vietnamese": "Máy pha cà phê ở đâu?",
+              "image": "",
+              "vocab": [
+                "coffee maker: máy pha cà phê"
+              ]
+            },
+            {
+              "id": "6OenCdxp7MiDnLiCKVkERdAasyMTX-cDHgt8BksXqVo",
+              "english": "On the bottom shelf.",
+              "vietnamese": "Trên ngăn kệ dưới cùng.",
+              "image": "",
+              "vocab": [
+                "bottom: phía dưới, dưới cùng",
+                "bottom shelf: ngăn kệ dưới cùng"
+              ]
+            },
+            {
+              "id": "zkFa6Kxy0PhBEHIKRnnbxTpelFsbKciyPFsfIRx-vJw",
+              "english": "A large serving spoon.",
+              "vietnamese": "Một chiếc thìa lớn dùng để múc thức ăn.",
+              "image": "",
+              "vocab": [
+                "serving spoon: thìa dùng để múc thức ăn",
+                "large: lớn"
+              ]
+            },
+            {
+              "id": "3PHnB2b4J-bfAPDg1ydsDfG2ltUPT8qC4BgAMYdZ4KY",
+              "english": "It was discounted.",
+              "vietnamese": "Nó đã được giảm giá.",
+              "image": "",
+              "vocab": [
+                "discount: giảm giá",
+                "be discounted: được giảm giá"
+              ]
+            },
+            {
+              "id": "uqDDtUjsEJe9xqxTMYMK70gO9UJmDYvo5qMm93hegwE",
+              "english": "Why are you calling the clients?",
+              "vietnamese": "Tại sao bạn đang gọi điện cho các khách hàng?",
+              "image": "",
+              "vocab": [
+                "call: gọi điện",
+                "client: khách hàng"
+              ]
+            },
+            {
+              "id": "wgZhxH1KX0fcUuqssbIgrF1U_qa2xvKhPtiMyvJR3ZA",
+              "english": "A spreadsheet with their contact information.",
+              "vietnamese": "Một bảng tính chứa thông tin liên hệ của họ.",
+              "image": "",
+              "vocab": [
+                "spreadsheet: bảng tính",
+                "contact information: thông tin liên hệ"
+              ]
+            },
+            {
+              "id": "yxR6NKhW-uWRuq-oOJjWoovBl6dOyXo9w-fnvXP2ieQ",
+              "english": "Because they canceled their order.",
+              "vietnamese": "Vì họ đã hủy đơn hàng.",
+              "image": "",
+              "vocab": [
+                "cancel: hủy bỏ",
+                "order: đơn hàng",
+                "cancel an order: hủy đơn hàng"
+              ]
+            },
+            {
+              "id": "OuuVsv6YXSssE2y6H4hqJafQNZ6QEoruA6TAds4Ijd0",
+              "english": "I can walk you there.",
+              "vietnamese": "Tôi có thể đi bộ dẫn bạn đến đó.",
+              "image": "",
+              "vocab": [
+                "walk someone somewhere: đi bộ dẫn ai đến một nơi"
+              ]
+            },
+            {
+              "id": "FPT0xcd9LX4t1pHaAAoIoMeZ35B66cW826eljddyEn4",
+              "english": "Who can update the website?",
+              "vietnamese": "Ai có thể cập nhật trang web?",
+              "image": "",
+              "vocab": [
+                "update: cập nhật",
+                "website: trang web"
+              ]
+            },
+            {
+              "id": "mdMelZV4qOGr3Tfi83q6etWOXU3yvsZ7W0yXg6-N4oI",
+              "english": "I like the new website too.",
+              "vietnamese": "Tôi cũng thích trang web mới.",
+              "image": "",
+              "vocab": [
+                "website: trang web",
+                "too: cũng"
+              ]
+            },
+            {
+              "id": "Y4KdDBkXFl-O1PjQ4WuXqI_1yc3YXO_4u2cKl1VAcbE",
+              "english": "Kento said he could do it.",
+              "vietnamese": "Kento nói rằng anh ấy có thể làm việc đó.",
+              "image": "",
+              "vocab": [
+                "say: nói",
+                "could: có thể"
+              ]
+            },
+            {
+              "id": "jbPUVHq2eFl1SJCwhb6ASwXtAE9pKmjfj8RT0f-Q6xo",
+              "english": "That's the right password.",
+              "vietnamese": "Đó là mật khẩu đúng.",
+              "image": "",
+              "vocab": [
+                "right: đúng, chính xác",
+                "password: mật khẩu"
+              ]
+            },
+            {
+              "id": "RPDmNqnnw9YOV0EGCFG5CPqnkR_-R1Wp0v6fHJQ0EH0",
+              "english": "When will your performance take place?",
+              "vietnamese": "Buổi biểu diễn của bạn sẽ diễn ra khi nào?",
+              "image": "",
+              "vocab": [
+                "performance: buổi biểu diễn",
+                "take place: diễn ra"
+              ]
+            },
+            {
+              "id": "uUFADo3pr-eQLISUj9MWsnI83X9PcDliIX10BgccGzg",
+              "english": "Next Tuesday.",
+              "vietnamese": "Thứ Ba tuần tới.",
+              "image": "",
+              "vocab": [
+                "next Tuesday: thứ Ba tuần tới"
+              ]
+            },
+            {
+              "id": "Ehl0yxTQIDKABq2sLN4xwxrbr-XJO7DGsOPoNzIe2fY",
+              "english": "No, I just checked.",
+              "vietnamese": "Không, tôi vừa kiểm tra rồi.",
+              "image": "",
+              "vocab": [
+                "just: vừa mới",
+                "check: kiểm tra"
+              ]
+            },
+            {
+              "id": "flg1XyxAsmEAuuc_AtIo27jE_Shz5UNoF7dMiTdE49E",
+              "english": "We shopped there yesterday.",
+              "vietnamese": "Chúng tôi đã mua sắm ở đó hôm qua.",
+              "image": "",
+              "vocab": [
+                "shop: mua sắm",
+                "yesterday: hôm qua"
+              ]
+            },
+            {
+              "id": "vD4QcxrVCsr3Vq2WFu-hux0iq6PF9rrXi6Boaz2lK7Q",
+              "english": "What will you get for completing the program?",
+              "vietnamese": "Bạn sẽ nhận được gì khi hoàn thành chương trình?",
+              "image": "",
+              "vocab": [
+                "complete: hoàn thành",
+                "program: chương trình",
+                "get: nhận được"
+              ]
+            },
+            {
+              "id": "fm-jJfw6IA0HXqMNJMunRJR6r6OkSZ4-5hLZtsaAeak",
+              "english": "How many hours a week?",
+              "vietnamese": "Bao nhiêu giờ mỗi tuần?",
+              "image": "",
+              "vocab": [
+                "how many: bao nhiêu",
+                "a week: mỗi tuần"
+              ]
+            },
+            {
+              "id": "YObS-gYBiTDxcJ34irtD-ZximlCiDGA_uMTivGeetGY",
+              "english": "Okay, thanks for asking.",
+              "vietnamese": "Được rồi, cảm ơn bạn đã hỏi.",
+              "image": "",
+              "vocab": [
+                "thanks for doing something: cảm ơn vì đã làm gì",
+                "thanks for asking: cảm ơn vì đã hỏi"
+              ]
+            },
+            {
+              "id": "et9dqHa0JX0KwQvl4CtsY_4jkfxCAJ8dLYPOtgRTVXE",
+              "english": "A certificate in accounting.",
+              "vietnamese": "Một chứng chỉ về kế toán.",
+              "image": "",
+              "vocab": [
+                "certificate: chứng chỉ",
+                "accounting: kế toán",
+                "certificate in: chứng chỉ về một lĩnh vực"
+              ]
+            },
+            {
+              "id": "5ANBbmPQwkaIbZz7g960XbI0fjkGT04fdZ3NfjRLeLk",
+              "english": "How did the company get its name?",
+              "vietnamese": "Tên của công ty có nguồn gốc như thế nào?",
+              "image": "",
+              "vocab": [
+                "get its name: có được tên gọi",
+                "company: công ty"
+              ]
+            },
+            {
+              "id": "xB_7o09UhiuZ-TQfYhdJhX4bIjg3RCn_yacZhTWFsB8",
+              "english": "There's a new guest list.",
+              "vietnamese": "Có một danh sách khách mời mới.",
+              "image": "",
+              "vocab": [
+                "guest: khách mời",
+                "guest list: danh sách khách mời"
+              ]
+            },
+            {
+              "id": "1XRrSUB2ytnWLGxrktc07LHbv1xgWfiwTnT37V3TNWY",
+              "english": "Oh, about three years ago.",
+              "vietnamese": "Ồ, khoảng ba năm trước.",
+              "image": "",
+              "vocab": [
+                "about: khoảng",
+                "three years ago: ba năm trước"
+              ]
+            },
+            {
+              "id": "XRH3Rum0DYcj0jZXdEH2ta516JUwH-NIoTzc5NPfYYA",
+              "english": "It's named after the owner.",
+              "vietnamese": "Nó được đặt theo tên của chủ sở hữu.",
+              "image": "",
+              "vocab": [
+                "be named after: được đặt theo tên",
+                "owner: chủ sở hữu"
+              ]
+            },
+            {
+              "id": "reI5hDaS_OdiH9S5mCFzWqPJoFZJLQx-8UFZcuZvzvk",
+              "english": "Who's leading the workshop on Friday?",
+              "vietnamese": "Ai sẽ phụ trách buổi hội thảo vào thứ Sáu?",
+              "image": "",
+              "vocab": [
+                "lead: chủ trì, phụ trách",
+                "workshop: buổi hội thảo thực hành"
+              ]
+            },
+            {
+              "id": "V1qA5toRB7P1g5FSlPzYkPqMCDjnaQtVcxbpcKFtEqg",
+              "english": "Nice seeing you too.",
+              "vietnamese": "Tôi cũng rất vui được gặp bạn.",
+              "image": "",
+              "vocab": [
+                "nice seeing you: rất vui được gặp bạn",
+                "too: cũng"
+              ]
+            },
+            {
+              "id": "-QE0NYw2KgFZ67XJAllj3-sVTN0bn7PHkak0EP9__IA",
+              "english": "The other team has a 10-point lead.",
+              "vietnamese": "Đội còn lại đang dẫn trước 10 điểm.",
+              "image": "",
+              "vocab": [
+                "the other team: đội còn lại",
+                "lead: khoảng cách dẫn trước",
+                "have a 10-point lead: dẫn trước 10 điểm"
+              ]
+            },
+            {
+              "id": "p3F6JSqvpdTaeS-y3-xFKwfA7aXDBSkZFYtS6ADRvc0",
+              "english": "It'll be Olga.",
+              "vietnamese": "Người đó sẽ là Olga.",
+              "image": "",
+              "vocab": [
+                "it'll be: đó sẽ là"
+              ]
+            },
+            {
+              "id": "B5GdX-_gam1OhZX7m7uun1EWUYeiOYj3LE6ios-c6qk",
+              "english": "When will the training sessions for the new security measures take place?",
+              "vietnamese": "Khi nào các buổi đào tạo về những biện pháp an ninh mới sẽ diễn ra?",
+              "image": "",
+              "vocab": [
+                "training session: buổi đào tạo",
+                "security measures: các biện pháp an ninh",
+                "take place: diễn ra"
+              ]
+            },
+            {
+              "id": "kqisr4HQpREgyjqiGhh6n0IQC6zB7dGib7Keu2dnkkc",
+              "english": "Yes, it was a complete success.",
+              "vietnamese": "Vâng, đó là một thành công trọn vẹn.",
+              "image": "",
+              "vocab": [
+                "complete: hoàn toàn, trọn vẹn",
+                "success: thành công",
+                "a complete success: một thành công trọn vẹn"
+              ]
+            },
+            {
+              "id": "LDCEy3tYWFiPv8dBWi-tAHExCJ0tK4K38qYNr7BSoE0",
+              "english": "The upstairs conference room is large enough.",
+              "vietnamese": "Phòng hội nghị trên tầng đủ rộng.",
+              "image": "",
+              "vocab": [
+                "upstairs: ở tầng trên",
+                "conference room: phòng hội nghị",
+                "large enough: đủ rộng"
+              ]
+            },
+            {
+              "id": "gdaxlSZAFCI9s32zcqDlvk3dq8zbvoIRa2bxcwOIy7I",
+              "english": "Not until the start of next month.",
+              "vietnamese": "Phải đến đầu tháng sau.",
+              "image": "",
+              "vocab": [
+                "not until: mãi cho đến, phải đến",
+                "the start of next month: đầu tháng sau"
+              ]
+            },
+            {
+              "id": "GQ8CGFUmCWxlE68Ke__7yDdCLUx8Esg8Md7z8F6XgCA",
+              "english": "Which day is most convenient for you?",
+              "vietnamese": "Ngày nào thuận tiện nhất đối với bạn?",
+              "image": "",
+              "vocab": [
+                "convenient: thuận tiện",
+                "most convenient: thuận tiện nhất",
+                "convenient for someone: thuận tiện đối với ai"
+              ]
+            },
+            {
+              "id": "krg34pIIBwTPHQPXjvhLfl1zglzVsS-medYuPb2p0Xc",
+              "english": "Yes, I'd appreciate it.",
+              "vietnamese": "Vâng, tôi sẽ rất cảm kích.",
+              "image": "",
+              "vocab": [
+                "appreciate: cảm kích, trân trọng",
+                "I'd appreciate it: tôi sẽ rất cảm kích"
+              ]
+            },
+            {
+              "id": "UYvHgGzviP26Kfgvcbx1LDlvUxmqu2UUKa_GsF8nowc",
+              "english": "Well, the conference begins on Thursday.",
+              "vietnamese": "À, hội nghị bắt đầu vào thứ Năm.",
+              "image": "",
+              "vocab": [
+                "conference: hội nghị",
+                "begin: bắt đầu"
+              ]
+            },
+            {
+              "id": "DBnIYVWnk7EUXq5VSjiM0N7iYdpmZ7y80beKry0aJ7M",
+              "english": "Yes, it's under the passenger seat.",
+              "vietnamese": "Vâng, nó ở dưới ghế hành khách.",
+              "image": "",
+              "vocab": [
+                "under: bên dưới",
+                "passenger: hành khách",
+                "passenger seat: ghế hành khách"
+              ]
+            },
+            {
+              "id": "7dzq1UP9eH0EPOqBSNP3GAkHCM7nfUuzJ7_eaT5Q0zc",
+              "english": "How was your lunch at the park?",
+              "vietnamese": "Bữa trưa của bạn tại công viên thế nào?",
+              "image": "",
+              "vocab": [
+                "how was: ... như thế nào",
+                "have lunch: ăn trưa",
+                "park: công viên"
+              ]
+            },
+            {
+              "id": "HKH4VH1Cf3x7Dv4VmjdL-Qf3zxb-NBbJTgrQygUKjCw",
+              "english": "I had an unexpected client meeting.",
+              "vietnamese": "Tôi có một cuộc họp đột xuất với khách hàng.",
+              "image": "",
+              "vocab": [
+                "unexpected: bất ngờ, đột xuất",
+                "client meeting: cuộc họp với khách hàng"
+              ]
+            },
+            {
+              "id": "Q_6OEFxNnudpWs1dS6Ctkzhv0sZep0lvht85YLxfi3A",
+              "english": "Three sugars, please.",
+              "vietnamese": "Cho tôi ba phần đường nhé.",
+              "image": "",
+              "vocab": [
+                "sugar: đường",
+                "please: làm ơn, vui lòng"
+              ]
+            },
+            {
+              "id": "Ka65QeO6oGIktnWcMO7ZOea54b87qvNahyvsRG1Dz50",
+              "english": "It's on the top shelf.",
+              "vietnamese": "Nó ở trên ngăn kệ trên cùng.",
+              "image": "",
+              "vocab": [
+                "shelf: ngăn kệ",
+                "top shelf: ngăn kệ trên cùng"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "totalCourses": 1,
+  "totalLessons": 2,
+  "totalSentences": 159
+}
