@@ -1810,25 +1810,6 @@
       .accuracy-ring-svg { width: 56px; height: 56px; }
       .accuracy-ring-num { font-size: 15px; }
     }
-    /* Grouped dictation: shared image, independently editable sentences */
-    .group-sheet { width:100%; display:grid; gap:12px; margin:12px 0; }
-    .group-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
-    .group-row { border:1px solid var(--line); border-radius:14px; padding:14px; min-width:0; }
-    .group-row.current { border-color:var(--p); }
-    .group-row-head { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
-    .group-row-label { font-weight:700; color:var(--p); margin-right:auto; }
-    .group-row .stage-center { padding:8px 0; min-height:100px; }
-    .group-row .word-canvas { justify-content:flex-start; gap:8px 10px; }
-    .group-row .word-slot { min-height:34px; }
-    .group-row .word-slot-text, .group-row .static-word { font-size:clamp(16px,2vw,23px); min-height:30px; }
-    .group-slot { font-size:clamp(16px,2vw,23px); width:100%; min-width:0; padding:4px 2px; border:0; border-bottom:1.5px solid var(--p); border-radius:0; background:transparent; text-align:center; outline:none; }
-    .group-slot:focus { border-bottom-width:2.5px; outline:none; }
-    .group-slot.wrong { border-color:var(--bad); color:var(--bad); }
-    .group-slot.correct { color:var(--p); }
-    .group-row .feedback-panel { max-width:none; }
-    .group-shared-image { align-self:center; margin:10px auto; }
-    .group-row .expert-textarea { text-align:left; font-size:18px; }
-    @media(max-width:600px) { .group-row { padding:10px; } .group-row-head .btn { min-height:40px; } }
   </style>
 </head>
 <body>
@@ -2966,35 +2947,6 @@
         },
         applyPayload(payload, source) {
           const courses = payload.courses || [];
-          courses.forEach(function (course) {
-            (course.lessons || []).forEach(function (lesson) {
-              const grouped = new Map();
-              (lesson.groups || []).forEach(function (group) {
-                (group.sentences || []).forEach(function (sentence) {
-                  grouped.set(sentence.id, Object.assign({}, sentence, {
-                    groupId: group.id,
-                    sheetId: group.groupId || sentence.sheetId || '',
-                    groupImage: group.image || ''
-                  }));
-                });
-              });
-              const flat = Array.isArray(lesson.sentences) && lesson.sentences.length
-                ? lesson.sentences : Array.from(grouped.values());
-              lesson.sentences = flat.map(function (sentence) {
-                const item = Object.assign({}, sentence, grouped.get(sentence.id) || {});
-                item.audio = /^https:\/\/[^\s]+$/i.test(String(item.audio || '').trim())
-                  ? String(item.audio).trim() : '';
-                return item;
-              });
-            });
-          });
-          AppState.data.totalGroups = payload.totalGroups || courses.reduce(function (sum, course) {
-            return sum + (course.lessons || []).reduce(function (n, lesson) {
-              return n + new Set(lesson.sentences.map(function (sentence) {
-                return sentence.groupId || sentence.id;
-              })).size;
-            }, 0);
-          }, 0);
           AppState.data.courses = courses;
           AppState.data.totalCourses = payload.totalCourses || courses.length;
           AppState.data.totalLessons = payload.totalLessons || 0;
@@ -3058,16 +3010,6 @@
         },
         stop() {
           AppState.audio.playToken = (AppState.audio.playToken || 0) + 1;
-          if (this.media) {
-            const media = this.media;
-            this.media = null;
-            media.onended = media.onerror = media.onplaying = null;
-            media.pause();
-            media.removeAttribute('src');
-            media.load();
-          }
-          clearTimeout(this.mediaTimeout);
-          this.sourceLabel = '';
           if (AppState.audio.loopTimer) {
             clearTimeout(AppState.audio.loopTimer);
             AppState.audio.loopTimer = null;
@@ -3084,7 +3026,6 @@
           return AppState.audio.voices.find(function (v) { return v.voiceURI === uri; }) || null;
         },
         getVoiceShortLabel() {
-          if (this.sourceLabel) return this.sourceLabel;
           const v = this.getSelectedVoice();
           if (!v) return 'en-US';
           const name = String(v.name || '').replace(/Microsoft\s+|Google\s+/i, '').trim();
@@ -3180,93 +3121,7 @@
               UIEngine.updateAudioStatusDOM();
             }
           }
-          this.playItems([sentence], { repeats: repeats, rate: customRate });
-        },
-        playItems(items, options) {
-          if (!items.length || (AppState.currentView === 'dictation' && AppState.session.isPaused)) return;
-          this.stop();
-          const self = this;
-          const opts = options || {};
-          const token = AppState.audio.playToken;
-          const rate = Number(opts.rate || AppState.settings.rate || 1);
-          const repeat = opts.repeats === 0 ? Infinity : Math.max(1, Number(opts.repeats) || 1);
-          let cycle = 0, index = 0;
-          AppState.audio.lastRateUsed = rate;
-          function valid() { return token === AppState.audio.playToken && (AppState.currentView !== 'dictation' || !AppState.session.isPaused); }
-          function next() {
-            if (!valid()) return;
-            index++;
-            if (index >= items.length) { index = 0; cycle++; }
-            if (cycle >= repeat) {
-              self.sourceLabel = '';
-              self.setPlayerStatus('ready', false);
-              return;
-            }
-            AppState.audio.loopTimer = setTimeout(play, Math.max(300, Number(AppState.settings.repeatDelayMs) || 650));
-          }
-          function tts(item) {
-            if (!valid()) return;
-            self.sourceLabel = 'System voice';
-            if (!self.supported) {
-              showToast('Không thể phát âm', 'Trình duyệt không hỗ trợ giọng đọc hệ thống.', 'warning');
-              self.stop(); return;
-            }
-            const utterance = new SpeechSynthesisUtterance(item.english);
-            const voice = self.getSelectedVoice();
-            utterance.lang = voice ? voice.lang : 'en-US';
-            if (voice) utterance.voice = voice;
-            utterance.rate = rate;
-            utterance.pitch = Number(AppState.settings.pitch || 1);
-            self.setPlayerStatus('playing', true);
-            utterance.onend = next;
-            utterance.onerror = function () { if (valid()) self.stop(); };
-            try { window.speechSynthesis.speak(utterance); } catch (e) { self.stop(); }
-          }
-          function play() {
-            if (!valid()) return;
-            const item = items[index];
-            if (!item.audio) { tts(item); return; }
-            const media = new Audio();
-            self.media = media;
-            self.sourceLabel = 'Original audio';
-            media.preload = 'auto';
-            media.playbackRate = rate;
-            let settled = false;
-            function release() {
-              clearTimeout(self.mediaTimeout);
-              media.onended = media.onerror = media.onplaying = null;
-              media.pause();
-              media.removeAttribute('src');
-              media.load();
-              if (self.media === media) self.media = null;
-            }
-            function fallback(error) {
-              if (settled || !valid()) return;
-              settled = true; release();
-              if (error && error.name === 'NotAllowedError') {
-                self.stop();
-                showToast('Hãy bấm nút phát âm', 'Trình duyệt đang chặn tự động phát audio.', 'warning');
-                return;
-              }
-              showToast('Audio gốc không phát được', 'Đang chuyển sang giọng đọc hệ thống.', 'warning');
-              tts(item);
-            }
-            media.onplaying = function () {
-              if (!valid()) return;
-              clearTimeout(self.mediaTimeout);
-              self.setPlayerStatus('playing', true);
-            };
-            media.onended = function () {
-              if (settled || !valid()) return;
-              settled = true; release(); next();
-            };
-            media.onerror = fallback;
-            self.setPlayerStatus('playing', true);
-            self.mediaTimeout = setTimeout(fallback, 15000);
-            media.src = item.audio;
-            try { Promise.resolve(media.play()).catch(fallback); } catch (error) { fallback(error); }
-          }
-          play();
+          this.speak(sentence.english, { repeats: repeats, rate: customRate });
         },
         slowReplay() {
           this.speakSentence(false, 0.75);
@@ -3469,18 +3324,7 @@
           AppState.ui.pendingReviewConfirm = false;
           AppState.ui.noteOpenFor = null;
 
-          const original = config.sentences || [];
-          const buckets = new Map();
-          original.forEach(function (sentence) {
-            const key = sentence.groupId || sentence.id;
-            if (!buckets.has(key)) buckets.set(key, []);
-            buckets.get(key).push(sentence);
-          });
-          const sentences = Array.from(buckets.values()).flatMap(function (items) {
-            return items.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
-          });
-          const requested = original[config.startIndex || 0];
-          const restoredIndex = requested ? sentences.findIndex(function (x) { return x.id === requested.id; }) : 0;
+          const sentences = config.sentences || [];
           if (sentences.length === 0) {
             showToast('Không có câu nào', 'Danh sách luyện tập hiện đang trống.', 'warning');
             return;
@@ -3492,7 +3336,7 @@
             subtitle: config.subtitle || '',
             courseId: config.courseId || null,
             lessonId: config.lessonId || null,
-            sentenceIndex: Math.max(0, restoredIndex),
+            sentenceIndex: Math.min(config.startIndex || 0, sentences.length - 1),
             sentences: sentences,
             answers: config.answers || {},
             rawAnswersByMode: config.rawAnswersByMode || {},
@@ -3513,7 +3357,7 @@
           UIEngine.render();
 
           if (AppState.settings.autoPlay) {
-            scheduleSentenceAudio(250);
+            setTimeout(function () { AudioEngine.speakSentence(true); }, 250);
           }
         },
         startLesson(courseId, lessonId, resume) {
@@ -3748,7 +3592,6 @@
         checkCurrentAnswer() {
           const sentence = this.getCurrentSentence();
           if (!sentence) return;
-          clearTimeout(AppState.ui.autoNextTimer);
 
           const diff = this.getDifficulty();
           const typedSentence = this.buildFullSentenceFromSlots(sentence);
@@ -3825,7 +3668,6 @@
 
           AppState.ui.pendingReviewConfirm = false;
           StorageService.flushSaveActiveSession();
-          if (AppState.ui.batchChecking) return;
           UIEngine.updateAccuracyRingDOM(result.accuracy);
           UIEngine.updateFeedbackDOM();
           UIEngine.updateDockDOM();
@@ -3833,7 +3675,7 @@
           UIEngine.renderWorkspaceTopbarOnly();
           UIEngine.updateSidebarBadges();
 
-          if (result.isPerfect && groupAllCorrect() && AppState.settings.autoNext && !revealed && !AppState.session.isPaused) {
+          if (result.isPerfect && AppState.settings.autoNext && !revealed && !AppState.session.isPaused) {
             clearTimeout(AppState.ui.autoNextTimer);
             AppState.ui.autoNextTimer = setTimeout(function () {
               DictationEngine.nextSentence();
@@ -3902,20 +3744,17 @@
           StorageService.flushSaveActiveSession();
           UIEngine.render();
           if (AppState.settings.autoPlay && !AppState.session.isPaused) {
-            scheduleSentenceAudio(220);
+            setTimeout(function () { AudioEngine.speakSentence(true); }, 220);
           }
         },
         nextSentence() {
-          const indices = groupIndices();
-          const last = indices[indices.length - 1];
-          if (last < AppState.session.sentences.length - 1) {
-            this.goToSentence(last + 1);
+          if (AppState.session.sentenceIndex < AppState.session.sentences.length - 1) {
+            this.goToSentence(AppState.session.sentenceIndex + 1);
           } else {
             const uncheckedCount = AppState.session.sentences.filter(function (s) {
-              const c = AppState.session.checked[s.id];
-              return !c || (!c.result && !c.everRevealed);
+              return !AppState.session.checked[s.id];
             }).length;
-            if (uncheckedCount > 0) {
+            if (uncheckedCount > 0 && !AppState.ui.pendingReviewConfirm) {
               AppState.ui.pendingReviewConfirm = true;
               showConfirm(
                 'Còn ' + uncheckedCount + ' câu chưa làm',
@@ -3932,12 +3771,8 @@
           }
         },
         prevSentence() {
-          const first = groupIndices()[0];
-          if (first > 0) {
-            const previous = AppState.session.sentences[first - 1];
-            const key = previous.groupId || previous.id;
-            const index = AppState.session.sentences.findIndex(function (x) { return (x.groupId || x.id) === key; });
-            this.goToSentence(index);
+          if (AppState.session.sentenceIndex > 0) {
+            this.goToSentence(AppState.session.sentenceIndex - 1);
           }
         },
         finishSession() {
@@ -4599,7 +4434,6 @@
         },
         updateSetting(key, value) {
           AppState.settings[key] = value;
-          if (key === 'autoNext' && !value) clearTimeout(AppState.ui.autoNextTimer);
           StorageService.saveSettings();
           if (key === 'theme') this.applyTheme();
           if (AppState.currentView === 'dictation') {
@@ -5159,10 +4993,8 @@
         },
         renderWorkspaceTopbarHTML() {
           const s = AppState.session;
-          const keys = Array.from(new Set(s.sentences.map(function (x) { return x.groupId || x.id; })));
-          const current = DictationEngine.getCurrentSentence();
-          const total = keys.length;
-          const currentNum = current ? keys.indexOf(current.groupId || current.id) + 1 : 0;
+          const total = s.sentences.length;
+          const currentNum = s.sentenceIndex + 1;
           const doneCount = Object.values(s.checked).filter(function (c) { return c.result && c.result.isPerfect; }).length;
           const pct = total > 0 ? Math.round((currentNum / total) * 100) : 0;
           const backLabel = s.subtitle || 'Khóa học';
@@ -5184,7 +5016,7 @@
               '</div>' +
               '<div class="workspace-counter-block">' +
                 '<div class="workspace-counter-text tabular-nums">' +
-                  '<span><strong>' + (groupIndices().length > 1 ? 'Nhóm ' : 'Mục ') + currentNum + '</strong> / ' + total + '</span>' +
+                  '<span><strong>Câu ' + currentNum + '</strong> / ' + total + '</span>' +
                   '<span>Đã làm ' + doneCount + ' câu</span>' +
                 '</div>' +
                 '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
@@ -5446,7 +5278,7 @@
           }
 
           const voiceEl = document.getElementById('ws-voice-label');
-          if (voiceEl) voiceEl.textContent = AudioEngine.sourceLabel || (DictationEngine.getCurrentSentence()?.audio ? 'Original audio' : AudioEngine.getVoiceShortLabel());
+          if (voiceEl) voiceEl.textContent = AudioEngine.getVoiceShortLabel();
 
           const sentence = DictationEngine.getCurrentSentence();
           const replayEl = document.getElementById('ws-replay-count');
@@ -5606,7 +5438,7 @@
           const ringColor = accVal === null ? 'var(--line)' : accVal >= 80 ? 'var(--p)' : accVal >= 50 ? 'var(--warning)' : 'var(--bad)';
           const showTrans = !!AppState.settings.showTranslation && diff !== 'blind';
 
-          const imgSrc = diff !== 'blind' ? normalizeImageUrl(sentence.groupImage || sentence.image) : '';
+          const imgSrc = diff !== 'blind' ? normalizeImageUrl(sentence.image) : '';
           let imageHtml = '';
           if (imgSrc) {
             imageHtml =
@@ -5691,7 +5523,7 @@
             ? '<div class="translation-box">' + escapeHtml(sentence.vietnamese) + '</div>'
             : '';
 
-          const noVoiceBanner = !sentence.audio && AudioEngine.supported && AppState.audio.voices.length === 0
+          const noVoiceBanner = AudioEngine.supported && AppState.audio.voices.length === 0
             ? '<div style="font-size:12px;color:var(--warning);background:var(--warning-bg);padding:6px 12px;border-radius:8px;margin-bottom:4px">Trình duyệt chưa tìm thấy giọng đọc tiếng Anh hệ thống. Bạn vẫn có thể luyện chép chính tả hoặc kiểm tra Cài đặt âm thanh.</div>'
             : '';
 
@@ -5736,7 +5568,7 @@
                 '<button id="stage-slow-btn" class="btn btn-outline btn-sm" style="min-height:30px;padding:4px 9px;font-size:12px" title="Nghe chậm 0.75x (Alt+S)">0.75x Chậm</button>' +
                 '<button id="stage-stop-audio-btn" class="icon-btn" style="width:30px;height:30px" title="Dừng phát âm" aria-label="Dừng phát âm">' + renderSvgIcon('square', { width: 13, height: 13 }) + '</button>' +
                 '<span class="audio-meta-chip tabular-nums" title="Giọng đọc & số lần nghe">' +
-                  '<span id="ws-voice-label">' + escapeHtml(AudioEngine.sourceLabel || (sentence.audio ? 'Original audio' : AudioEngine.getVoiceShortLabel())) + '</span>' +
+                  '<span id="ws-voice-label">' + escapeHtml(AudioEngine.getVoiceShortLabel()) + '</span>' +
                   '<span aria-hidden="true">·</span>' +
                   '<span id="ws-replay-count">' + replayCnt + ' lượt</span>' +
                 '</span>' +
@@ -6144,7 +5976,7 @@
               '</div>' +
             '</div>' +
             '<div style="display:flex;align-items:center;gap:8px;flex-shrink:0">' +
-              '<button class="icon-btn" data-play-sentence-id="' + escapeHtml(s.id) + '" title="Nghe câu này">' + renderSvgIcon('volume-2', { width: 17, height: 17 }) + '</button>' +
+              '<button class="icon-btn" data-speak-word="' + escapeHtml(s.english) + '" title="Nghe câu này">' + renderSvgIcon('volume-2', { width: 17, height: 17 }) + '</button>' +
               (activeTab === 'bookmarks'
                 ? '<button class="icon-btn" data-toggle-bookmark="' + escapeHtml(s.id) + '" title="Bỏ lưu">' + renderSvgIcon('bookmark-x', { width: 17, height: 17 }) + '</button>'
                 : activeTab === 'mistakes'
@@ -6334,7 +6166,7 @@
                   '<div class="meta-line"><span>' + escapeHtml(item.courseName) + '</span>' + (item.lessonName ? '<span>·</span><span>' + escapeHtml(item.lessonName) + '</span>' : '') + '</div>') +
               '<div style="display:flex;gap:8px;margin-top:8px">' +
                 '<button class="btn btn-soft btn-sm" data-speak-word="' + escapeHtml(item.phrase) + '">' + renderSvgIcon('volume-2', { width: 15, height: 15 }) + '<span>Phát âm từ</span></button>' +
-                '<button class="btn btn-outline btn-sm" data-play-sentence-id="' + escapeHtml(item.sentenceId) + '">' + renderSvgIcon('headphones', { width: 15, height: 15 }) + '<span>Nghe cả câu</span></button>' +
+                '<button class="btn btn-outline btn-sm" data-speak-word="' + escapeHtml(item.english) + '">' + renderSvgIcon('headphones', { width: 15, height: 15 }) + '<span>Nghe cả câu</span></button>' +
               '</div>' +
             '</div>' +
             '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">' +
@@ -7403,255 +7235,6 @@
       /* =========================================
          16. APPLICATION INITIALIZATION
       ========================================= */
-      /* Grouped practice adapter: keep existing sentence-level records and tools. */
-      function groupIndices() {
-        const current = DictationEngine.getCurrentSentence();
-        if (!current) return [];
-        const key = current.groupId || current.id;
-        return AppState.session.sentences.reduce(function (out, item, index) {
-          if ((item.groupId || item.id) === key) out.push(index);
-          return out;
-        }, []);
-      }
-      function groupAllCorrect() {
-        return groupIndices().every(function (index) {
-          const c = AppState.session.checked[AppState.session.sentences[index].id];
-          return c && c.result && c.result.isPerfect && !c.revealed;
-        });
-      }
-      function groupReady() {
-        return groupIndices().every(function (index) {
-          const c = AppState.session.checked[AppState.session.sentences[index].id];
-          return c && (c.revealed || (c.result && c.result.isPerfect && c.typed === DictationEngine.buildFullSentenceFromSlots(AppState.session.sentences[index])));
-        });
-      }
-      function scheduleSentenceAudio(delay) {
-        const session = AppState.session;
-        const index = session.sentenceIndex;
-        const token = AppState.audio.playToken;
-        setTimeout(function () {
-          if (AppState.currentView !== 'dictation' || AppState.session !== session || session.sentenceIndex !== index || session.isPaused || !AppState.settings.autoPlay || token !== AppState.audio.playToken) return;
-          if (groupIndices().length > 1) playGroup(true);
-          else AudioEngine.speakSentence(true);
-        }, delay);
-      }
-      function playGroup(auto) {
-        if (AppState.session.isPaused) return;
-        const items = groupIndices().map(function (index) { return AppState.session.sentences[index]; });
-        if (!auto) {
-          items.forEach(function (item) {
-            const c = AppState.session.checked[item.id] || {};
-            c.replayCount = (c.replayCount || 0) + 1;
-            AppState.session.checked[item.id] = c;
-            const p = AppState.progress[item.id];
-            if (p) p.replayCount = (p.replayCount || 0) + 1;
-          });
-          StorageService.saveProgress();
-          StorageService.scheduleSaveActiveSession();
-        }
-        AudioEngine.playItems(items, { repeats: auto ? Number(AppState.settings.autoPlayCount) : 1 });
-      }
-      const originalStage = UIEngine.renderDictationStageHTML;
-      const originalDock = UIEngine.buildDockHTML;
-      const originalCheck = DictationEngine.checkCurrentAnswer;
-      const originalDifficulty = DictationEngine.setDifficulty;
-      const originalDrawer = UIEngine.openDrawer;
-      function groupCompactRow(sentence, index) {
-        const diff = DictationEngine.getDifficulty();
-        const checked = AppState.session.checked[sentence.id] || {};
-        let inputs;
-        if (DictationEngine.isFreeTypeMode(diff)) {
-          inputs = '<textarea class="expert-textarea" data-group-free="' + index + '" rows="2" spellcheck="false" autocomplete="off" aria-label="Nhập câu ' + (index + 1) + '">' + escapeHtml(AppState.session.answers[sentence.id] || '') + '</textarea>';
-        } else {
-          const typed = DictationEngine.getTypedSlotsArray(sentence);
-          let edit = 0;
-          inputs = '<div class="word-canvas">' + DictationEngine.getWordSlots(sentence).map(function (slot) {
-            if (!slot.editable) return '<span class="word-slot static-word">' + escapeHtml(slot.raw) + '</span>';
-            const pos = edit++;
-            const value = typed[pos] || '';
-            const target = slot.clean || slot.raw;
-            const level = HintEngine.getSlotRevealLevel(sentence.id, pos);
-            const hint = diff === 'basic' || level ? target.slice(0, Math.max(1, Math.min(3, level))) : '';
-            const norm = function (v) { return AnswerEngine.normalizeText(v, AppState.settings.strictMode, AppState.settings.ignoreCase); };
-            const cls = checked.result || (AppState.settings.liveFeedback && value) ? (norm(value) === norm(target) ? ' correct' : ' wrong') : '';
-            return '<span style="width:' + Math.min(220, Math.max(26, measureWordWidth(value, target) * .8)) + 'px;max-width:100%"><input class="group-slot' + cls + '" data-group-slot="' + index + '" data-slot="' + pos + '" value="' + escapeHtml(value) + '" placeholder="' + escapeHtml(hint) + '" aria-label="Từ ' + (pos + 1) + '" autocomplete="off" autocapitalize="off" spellcheck="false"></span>';
-          }).join('') + '</div>';
-        }
-        const feedback = UIEngine.buildFeedbackHTML(sentence).replace(/id="(fb-[^"]+)"/g, 'data-group-fb="$1"');
-        return inputs + (AppState.settings.showTranslation && diff !== 'blind' && sentence.vietnamese ? '<div class="translation-box">' + escapeHtml(sentence.vietnamese) + '</div>' : '') + feedback;
-      }
-      UIEngine.buildDockHTML = function (sentence) {
-        let html = originalDock.call(this, sentence);
-        const indices = groupIndices();
-        if (indices.length < 2) return html;
-        const ready = groupReady();
-        html = html.replace(/data-primary-mode="(?:next|check)"/, 'data-primary-mode="' + (ready ? 'next' : 'check') + '"');
-        html = html.replace(/<span>(?:Hoàn thành|Tiếp tục|Kiểm tra)<\/span>/, '<span>' + (ready ? (indices[indices.length - 1] === AppState.session.sentences.length - 1 ? 'Hoàn thành' : 'Nhóm tiếp theo') : 'Kiểm tra tất cả') + '</span>');
-        if (indices[0] === 0) html = html.replace('id="dock-prev-btn"', 'disabled id="dock-prev-btn"');
-        return html;
-      };
-      UIEngine.renderDictationStageHTML = function () {
-        const html = originalStage.call(this);
-        const indices = groupIndices();
-        if (indices.length < 2) return html;
-        const centerStart = html.indexOf('<div class="stage-center"');
-        const dockStart = html.indexOf('<div id="stage-dock-holder">');
-        if (centerStart < 0 || dockStart < 0) return html;
-        const active = AppState.session.sentenceIndex;
-        const activeCenter = html.slice(centerStart, dockStart).replace(/<div class="sentence-image-box"[\s\S]*?<\/div>/, '');
-        const items = indices.map(function (index) { return AppState.session.sentences[index]; });
-        const img = DictationEngine.getDifficulty() === 'blind' ? '' : normalizeImageUrl(items.find(function (x) { return x.groupImage; })?.groupImage || items.find(function (x) { return x.image; })?.image || '');
-        const shared = img ? '<div class="sentence-image-box group-shared-image" id="sentence-image-box" data-lightbox-src="' + escapeHtml(img) + '"><img src="' + escapeHtml(img) + '" alt="Hình minh họa nhóm" referrerpolicy="no-referrer"></div>' : '';
-        const rows = indices.map(function (index, offset) {
-          const item = AppState.session.sentences[index];
-          const c = AppState.session.checked[item.id] || {};
-          const label = offset < 26 ? String.fromCharCode(65 + offset) : String(offset + 1);
-          return '<section class="group-row ' + (index === active ? 'current' : '') + '" data-group-row="' + index + '"><div class="group-row-head"><span class="group-row-label">' + label + '. ' + (index === active ? 'Đang chọn' : '') + '</span><span class="audio-meta-chip">' + (item.audio ? 'Original audio' : 'System voice') + '</span>' + (typeof c.accuracy === 'number' ? '<span class="audio-meta-chip">' + c.accuracy + '%</span>' : '') + '<button class="btn btn-soft btn-sm" data-group-play="' + index + '">' + renderSvgIcon('volume-2') + 'Nghe</button><button class="btn btn-outline btn-sm" data-group-select="' + index + '">' + (index === active ? 'Đang chọn' : 'Chọn câu') + '</button></div>' + (index === active ? activeCenter : groupCompactRow(item, index)) + '</section>';
-        }).join('');
-        return html.slice(0, centerStart) + '<div class="group-sheet"><div class="group-heading"><span class="label-caps">Nhóm ' + escapeHtml(items[0].sheetId || '') + ' · ' + items.length + ' câu</span><button class="btn btn-primary btn-sm" id="group-play-all">' + renderSvgIcon('play') + 'Phát tất cả</button></div>' + shared + rows + '</div>' + html.slice(dockStart);
-      };
-      function checkGroup() {
-        const indices = groupIndices();
-        if (indices.length < 2) { originalCheck.call(DictationEngine); return; }
-        const active = AppState.session.sentenceIndex;
-        clearTimeout(AppState.ui.autoNextTimer);
-        AppState.ui.batchChecking = true;
-        try {
-          indices.forEach(function (index) {
-            const item = AppState.session.sentences[index];
-            const c = AppState.session.checked[item.id];
-            if (c && (c.revealed || (c.result && c.result.isPerfect && c.typed === DictationEngine.buildFullSentenceFromSlots(item)))) return;
-            AppState.session.sentenceIndex = index;
-            originalCheck.call(DictationEngine);
-          });
-        } finally {
-          AppState.session.sentenceIndex = active;
-          AppState.ui.batchChecking = false;
-        }
-        StorageService.flushSaveActiveSession();
-        UIEngine.renderDictationStageOnly();
-        UIEngine.updateSidebarBadges();
-        if (groupAllCorrect() && AppState.settings.autoNext && !AppState.session.isPaused) {
-          AppState.ui.autoNextTimer = setTimeout(function () { DictationEngine.nextSentence(); }, AppState.settings.autoNextDelay || 2000);
-        }
-      }
-      DictationEngine.checkCurrentAnswer = checkGroup;
-      DictationEngine.setDifficulty = function (next) {
-        if (next === this.getDifficulty()) return;
-        const prev = this.getDifficulty();
-        const active = this.getCurrentSentence();
-        const answers = AppState.session.answers;
-        const byMode = AppState.session.rawAnswersByMode;
-        AppState.session.sentences.forEach(function (sentence) {
-          if (active && sentence.id === active.id) return;
-          const modes = byMode[sentence.id] || (byMode[sentence.id] = {});
-          modes[prev] = answers[sentence.id] || '';
-          answers[sentence.id] = typeof modes[next] === 'string' ? modes[next] : '';
-        });
-        originalDifficulty.call(this, next);
-      };
-      UIEngine.openDrawer = function () {
-        originalDrawer.call(this);
-        const grid = document.getElementById('drawer-grid');
-        const seen = new Set();
-        let n = 0;
-        grid.innerHTML = AppState.session.sentences.map(function (item, index) {
-          const key = item.groupId || item.id;
-          if (seen.has(key)) return '';
-          seen.add(key); n++;
-          const items = AppState.session.sentences.filter(function (x) { return (x.groupId || x.id) === key; });
-          const records = items.map(function (x) { return AppState.session.checked[x.id]; });
-          const cls = groupIndices().includes(index) ? 'current' : records.every(function (c) { return c && c.result && c.result.isPerfect; }) ? 'correct' : records.some(function (c) { return c && c.result; }) ? 'wrong' : '';
-          return '<button class="num-cell ' + cls + '" data-jump-sentence="' + index + '" title="' + items.length + ' câu">' + n + '</button>';
-        }).join('');
-      };
-      function selectGroupRow(index, render) {
-        if (!groupIndices().includes(index)) return false;
-        if (index !== AppState.session.sentenceIndex) {
-          AudioEngine.stop();
-          clearTimeout(AppState.ui.autoNextTimer);
-          AppState.session.sentenceIndex = index;
-          AppState.ui.activeSlotIndex = 0;
-          StorageService.flushSaveActiveSession();
-          if (render) UIEngine.renderDictationStageOnly();
-        }
-        return true;
-      }
-      document.addEventListener('input', function (event) {
-        const el = event.target;
-        if (el.matches('#smart-master-input,#expert-dictation-input')) clearTimeout(AppState.ui.autoNextTimer);
-        if (!el.matches('[data-group-slot],[data-group-free]')) return;
-        clearTimeout(AppState.ui.autoNextTimer);
-        const index = Number(el.getAttribute('data-group-slot') ?? el.getAttribute('data-group-free'));
-        const sentence = AppState.session.sentences[index];
-        if (!sentence) return;
-        if (el.hasAttribute('data-group-free')) {
-          AppState.session.answers[sentence.id] = el.value;
-          const modes = AppState.session.rawAnswersByMode[sentence.id] || (AppState.session.rawAnswersByMode[sentence.id] = {});
-          modes[DictationEngine.getDifficulty()] = el.value;
-        } else {
-          const pos = Number(el.dataset.slot);
-          const arr = DictationEngine.getTypedSlotsArray(sentence);
-          arr[pos] = el.value;
-          DictationEngine.setTypedSlotsArray(sentence, arr);
-          el.classList.remove('correct', 'wrong');
-          if (AppState.settings.liveFeedback && el.value) {
-            const slot = DictationEngine.getEditableSlots(sentence)[pos];
-            const norm = function (v) { return AnswerEngine.normalizeText(v, AppState.settings.strictMode, AppState.settings.ignoreCase); };
-            el.classList.add(norm(el.value) === norm(slot.clean || slot.raw) ? 'correct' : 'wrong');
-          }
-        }
-        const c = AppState.session.checked[sentence.id];
-        if (c && c.result) { delete c.result; delete c.accuracy; }
-        const row = el.closest('.group-row');
-        if (row) row.querySelectorAll('.feedback-panel').forEach(function (x) { x.remove(); });
-        UIEngine.updateDockDOM();
-        StorageService.scheduleSaveActiveSession();
-      });
-      document.addEventListener('paste', function (event) {
-        if (event.target.matches('[data-group-slot],[data-group-free]') && !AppState.settings.allowPaste) event.preventDefault();
-      }, true);
-      document.addEventListener('keydown', function (event) {
-        const el = event.target;
-        if (!el.matches('[data-group-slot],[data-group-free]') || event.isComposing) return;
-        if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); event.stopPropagation(); checkGroup(); }
-        if (event.key === ' ' && el.hasAttribute('data-group-slot')) {
-          const all = Array.from(el.closest('.group-row').querySelectorAll('[data-group-slot]'));
-          const next = all[all.indexOf(el) + 1];
-          if (next) { event.preventDefault(); next.focus(); }
-        }
-      });
-      document.addEventListener('click', function (event) {
-        const target = event.target;
-        const playAll = target.closest('#group-play-all');
-        if (playAll) { event.stopImmediatePropagation(); playGroup(false); return; }
-        const button = target.closest('[data-group-play],[data-group-select],[data-group-fb]');
-        if (button) {
-          event.stopImmediatePropagation();
-          const index = Number(button.dataset.groupPlay ?? button.dataset.groupSelect ?? button.closest('[data-group-row]').dataset.groupRow);
-          if (!selectGroupRow(index, true)) return;
-          if (button.hasAttribute('data-group-play') || button.dataset.groupFb === 'fb-speak-sentence') AudioEngine.speakSentence(false);
-          else if (button.dataset.groupFb === 'fb-retry-btn') DictationEngine.retryCurrentSentence();
-          else if (button.dataset.groupFb === 'fb-reveal-btn') DictationEngine.toggleRevealAnswer();
-          return;
-        }
-        const save = target.closest('[data-save-vocab]');
-        const row = target.closest('[data-group-row]');
-        if (save && row) {
-          event.stopImmediatePropagation();
-          const item = AppState.session.sentences[Number(row.dataset.groupRow)];
-          if (item) VocabularyEngine.toggleSave(item, save.dataset.saveVocab);
-          UIEngine.renderDictationStageOnly();
-        }
-        const whole = target.closest('[data-play-sentence-id]');
-        if (whole) {
-          event.stopImmediatePropagation();
-          const meta = findSentenceMeta(whole.dataset.playSentenceId);
-          if (meta) AudioEngine.playItems([meta.sentence], { repeats: 1 });
-          else { const item = Object.values(AppState.vocabulary).find(function (v) { return v.sentenceId === whole.dataset.playSentenceId; }); if (item) AudioEngine.speak(item.english, { repeats: 1 }); }
-        }
-      }, true);
-
       function init() {
         StorageService.loadAll();
         SettingsManager.applyTheme();
